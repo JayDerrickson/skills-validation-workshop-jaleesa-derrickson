@@ -1,0 +1,68 @@
+{
+  "eval_set_result_id": "challenge_6_storm_response_evalset_1796426564.999628",
+  "eval_set_result_name": "challenge_6_storm_response_evalset_1796426564.999628",
+  "eval_set_id": "storm_response_evalset",
+  "eval_case_results": [
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_04_operator_shift_limits_and_rest",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___6cf15814-7617-433e-8765-974759e3f2fa",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_03_commercial_chain_and_pilot_escort",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___6cce98c8-cf60-49c8-9408-a4789c2f4797",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_02_operator_wind_chill_safety",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___4952bc38-4386-496f-84ce-9223c08d9349",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_01_avalanche_artillery_safety_buffer",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___3b60ed0f-72a5-4d8e-a614-1e6a50ce3c32",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_05_coordinated_road_status_and_policy",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___fcf0f7f5-af21-4433-a547-af2d58a116f3",
+      "session_details": null,
+      "user_id": "test_user_id"
+    }
+  ],
+  "creation_timestamp": 1796426564.999628
+}

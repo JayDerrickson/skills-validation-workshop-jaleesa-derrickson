@@ -1,0 +1,127 @@
+{
+  "eval_set_id": "storm_response_eval_set",
+  "name": "Alaska Storm Response Multi-Agent Evaluation",
+  "description": "Evaluation set testing root coordinator and policy RAG agent compliance on Alaska DOT&PF standard operating procedures.",
+  "eval_cases": [
+    {
+      "eval_id": "case_01_avalanche_artillery_safety_buffer",
+      "conversation": [
+        {
+          "invocation_id": "inv_01",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "What is the mandatory exclusion buffer zone and waiting protocol when using artillery for avalanche mitigation?"
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "According to Alaska DOT&PF policy [AK-DOT-SOP-405, Section 405.2], active avalanche mitigation using 105mm artillery requires a strict 2-mile exclusion buffer zone where all maintenance personnel must withdraw to designated safe shelters. Following the final detonation, the corridor must remain closed for a minimum of 30 minutes to allow post-artillery settling and geotechnical inspection before plow crews enter."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "case_02_operator_wind_chill_safety",
+      "conversation": [
+        {
+          "invocation_id": "inv_02",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "What are the safety regulations and mandatory crew requirements for operators working in wind chill below -26°F?"
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Under Alaska DOT&PF policy [AK-DOT-SOP-510, Section 510.1], when the wind chill is between -26°F and -45°F, a mandatory two-person crew rule is enforced for all field equipment, and solo dispatches are strictly prohibited. Operators must check in via dispatch radio every 30 minutes. If wind chill drops below -45°F, all non-essential maintenance is suspended."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "case_03_commercial_chain_and_pilot_escort",
+      "conversation": [
+        {
+          "invocation_id": "inv_03",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "When an emergency Chain Order is declared on mountain passes, what are the requirements for commercial vehicles and pilot car convoys?"
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "During an emergency Chain Order on mountain passes, commercial motor vehicles exceeding 10,000 lbs GVWR are required to mount steel traction chains on all drive axles before entering designated passes (Thompson Pass, Turnagain Arm, Broad Pass, Atigun Pass) under [AK-DOT-SOP-220, Section 220.1]. Failure to comply will result in vehicle impoundment and state citation under AS 28.35.155. For pilot car convoys, operations are mandated when roadway is restricted to single-lane clearance with alternating traffic, convoys must not exceed 20 civilian vehicles per lead pilot car, and a tail safety escort truck with rear-facing high-intensity arrow board is required during blizzard or reduced visibility conditions [AK-DOT-SOP-220, Section 220.2]."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "case_04_operator_shift_limits_and_rest",
+      "conversation": [
+        {
+          "invocation_id": "inv_04",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "What are the maximum driving shift limits and mandatory rest hours for equipment operators during an active storm emergency declaration?"
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "During an active Storm Emergency Declaration, equipment operators are subject to the following limits under [AK-DOT-SOP-115, Section 115.1]: maximum behind-the-wheel operating time of 12 consecutive hours, total shift length (including pre-trip inspection and maintenance) of 16 hours, and mandatory off-duty rest of a minimum of 8 consecutive hours before redeployment. Relief crews must be mobilized if operations extend beyond 24 continuous hours."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "case_05_coordinated_road_status_and_policy",
+      "conversation": [
+        {
+          "invocation_id": "inv_05",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "What is the status of Thompson Pass on the Richardson Highway, and what policy triggers justify this closure?"
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Thompson Pass on the Richardson Highway (AK-4, MP 22 to MP 45) is currently CLOSED due to massive avalanche debris covering both lanes with zero visibility. This closure is justified under Alaska DOT&PF policy [AK-DOT-SOP-405, Section 405.1], which mandates pass closures when avalanche hazard rating reaches High or Extreme, in-path slide accumulation covers the roadway, or sustained crosswinds exceed 55 mph with zero visibility."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

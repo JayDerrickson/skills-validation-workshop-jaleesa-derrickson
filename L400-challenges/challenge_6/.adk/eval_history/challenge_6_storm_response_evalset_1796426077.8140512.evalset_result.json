@@ -1,0 +1,68 @@
+{
+  "eval_set_result_id": "challenge_6_storm_response_evalset_1796426077.8140512",
+  "eval_set_result_name": "challenge_6_storm_response_evalset_1796426077.8140512",
+  "eval_set_id": "storm_response_evalset",
+  "eval_case_results": [
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_01_avalanche_artillery_safety_buffer",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___d0b4a287-052d-4a87-acf3-1ec4478ddb58",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_02_operator_wind_chill_safety",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___59378349-c98c-444d-a6b9-838d3fe90a25",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_03_commercial_chain_and_pilot_escort",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___72de067c-e33a-488d-b2f0-1098b9d86af1",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_05_coordinated_road_status_and_policy",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___ca46f17c-c64b-47c3-bc7c-025a598bf0be",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_04_operator_shift_limits_and_rest",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___05a4fefd-2372-47d7-819e-dc9090ba5fe0",
+      "session_details": null,
+      "user_id": "test_user_id"
+    }
+  ],
+  "creation_timestamp": 1796426077.8140512
+}

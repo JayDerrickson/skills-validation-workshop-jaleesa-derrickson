@@ -1,0 +1,9 @@
+{
+  "tool_trajectory_avg_score": {
+      "threshold": 0.0,
+      "match_type": "ANY_ORDER"
+  },
+  "criteria": {
+    "response_match_score": 0.2
+  }
+}

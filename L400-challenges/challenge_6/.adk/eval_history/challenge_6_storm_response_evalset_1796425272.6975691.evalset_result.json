@@ -1,0 +1,591 @@
+{
+  "eval_set_result_id": "challenge_6_storm_response_evalset_1796425272.6975691",
+  "eval_set_result_name": "challenge_6_storm_response_evalset_1796425272.6975691",
+  "eval_set_id": "storm_response_evalset",
+  "eval_case_results": [
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_03_commercial_chain_and_pilot_escort",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___97f7393b-43fb-4e53-b497-401c5bf082a9",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_05_coordinated_road_status_and_policy",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___67311570-b5b2-4b6f-af0d-492bcb5232c5",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_01_avalanche_artillery_safety_buffer",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___f66dd47d-3820-496c-85a8-eb0f13596bc3",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_04_operator_shift_limits_and_rest",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.2,
+          "criterion": {
+            "threshold": 0.2,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.5742574257425743,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2423.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 2423.0,
+              "input_tokens": 1784.0,
+              "prompt_tokens": 1784.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 639.0,
+              "candidates_tokens": 269.0,
+              "reasoning_tokens": 370.0
+            }
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 16.291,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-fe3881fe-b36e-4917-abca-c953dbe0c6bb",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What are the maximum driving shift limits and mandatory rest hours for equipment operators during an active storm emergency declaration?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "**OPERATIONAL SAFETY DIRECTIVE: OPERATOR SHIFT LIMITS & REST REQUIREMENTS**  \n**Governing Standard:** Alaska DOT&PF SOP-115 (Section 115.1: *Emergency Storm Declaration Operating Limits*)\n\n---\n\n### **1. Maximum Shift Limits**\n* **Behind-the-Wheel Operating Time:** Maximum **12 consecutive hours** of active driving/equipment operation (*strict life-safety limit*).\n* **Total Shift Duration:** Maximum **16 hours total** (inclusive of pre-/post-trip vehicle inspections, chain-up, fueling, de-icing maintenance, and operational briefings).\n\n---\n\n### **2. Mandatory Rest Hours**\n* **Off-Duty Rest Requirement:** Minimum **8 consecutive hours** of uninterrupted, off-duty rest before an operator can be redeployed or assigned to another operational rotation.\n\n---\n\n### **3. Extended Operations & Relief Staging**\n* **Continuous Operations Rule:** When active storm maintenance operations extend beyond **24 continuous hours**, relief crews must be mobilized and staged to rotate incoming shifts and prevent operator fatigue-induced incidents.",
+                  "thought": null,
+                  "thought_signature": "AY89a19mksWATOuPNeyMULSXwtf4IBsyBbOhsGjY4Tt8DMBpUbOF2mOnnBRi8qeHC5iVD-M-l7Q17OJu42aHFsuH-Nv9h41CG46Qf8xLipnG3OGGs3Cr0JiI8wNYuakqPSf0RzPgX7c72oTWo1vpB4d9a_SZzwr-XALESIGQO_kIWPxqmc0oFL5IaenyyHTUR7JFutXfNA39rckSf6ZJ9QbYKocydtyCGPJBPbkGM6YbS8at8azX2qVv1fac8vAOnn2VI59FBOCscjLEvt9RTyYw5qOvsm1RXE9qTAdnKVOtCoXUDdX2ADm6_kvKJrV4JBLdXAzMAe5I5pSHaePtEBNn9Fp0djpPtAY6pGJtfjoVoogFFwFcd6_XILsYTd0uIeh1v0JL38MQBqUQeiGErntY3ZU_whHUl9qi-w9VlFQkAuuxMAO40RiwFuR0pn61ajuzWCinYaaDB0r2kI7LyrnaVBJvJDDjsKigxVwDjhmde9URvSUCrNhBLPakIBgvGfihAubeBL2XBW6IYcjyKB9nmy0OSfmPDVgTSJpCxGHauI3-AwRUU_BNGKunPB_JXadcCBP4B7ZiDjuSonnQujicMQiuJoCO7jGFbNER6DCt-sRjRjqfG6OuSg-0B4iABC0GRZePitkdVsjxbEAGw51d9H06HYMAhZetAhj5DPKM7TTtGbM7jc0t6UmcZeebBOeqUu2yeUCzTXy6GHePOKmx8O9j4Lkm4pwUsazVBYtvBl-oYbyApDsG5UAfI_je4YP4KA2HAUSG_vPu-vqwt1jX-pm_vT9ztEGUd72UbjsQqDggHXdaPYtr9yd6GodyUO-Bk67ctbCAcG62tBNKUyIzh-ycuZsRg-CR",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "call_11402503486823498358",
+                          "args": {
+                            "request": "maximum driving shift limits and mandatory rest hours for equipment operators during active storm emergency declaration Alaska DOT&PF"
+                          },
+                          "name": "policy_rag_agent",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "AY89a186cHXw0yBtI4Mi9N5RqSYsLMfeuvJP1bSrCyUswEoL8e8QIjs1sN29AHWWDCsivTmt8ksCUBOg6zZzkiLRiPj_qSRUC0cGHsS13iyfcZ_lsUvPiMT2RiOMmS878-WshoP1FneyqZpeJ1_gq8m9TWLsuMaGsog06lm3pkLfv4WR9pLyhqrcyJfawvdwT-PcXemcke5tA_U0WObJispbRWDOt2e9dPKn9F2TQPKJO_YYc7z1RPYIjR-K_Lej7HB25v-jTtLROZbjCXQjr3JhcI6GcjtO_6Eb5wOpb9a3wLVoQ1YsKl0Py1iyKT_Mp6Eo7Jqy4Z7buIdJruGgHxiah-wbSmlxONgxmmg1u9Ne0lfApHy1Gia6jH6uMvNQJ2Zn5z4kog4ADLa88n1fxDpbxv4lACj8RJgZ5jlOQj-Tz4-gs7e5hK2HRvRi7u5fu_P7LNf_By4uHtmswN0YUtskPJKYngkM_V6QTZc5QMCghrXoOcnSTuqgwbuqLm3t9c7S3Iq9-Y7-OYvlcIAy_MQgm5qhzSbsedkduEvxXDXhGKbFcQI-PJ4OOKz6_85qJs_tz1eUnYFgT7LQQKbxzUXcHdiZARIJWIHL3tP-uwSa8n2lsl3gSjObZGGRXHbacVfViJrGxgX7MXWTzeWUx5vciylY1b-0DyUkR_-g3tPnzZDZrXtkGsR3QxalItElomij9aP73KGZ5vqzx1XVYABKBYI-kt2v5kRtJz33k34Tp3yt4E-bAdTmAVErOqhK5nUA39qosPmxivvrJuNtW4Km16mzGGRFOyYqw3VZFTBq-YfxUegDsl9kVAKzw2h0xs-0V5mU3DzTsQaXD6e1NUqN-_mRCGJyw_lzqhg9qjTL9HwErAmak8vZVDNPB3ljA3ZBM7Bbw0eHfAAtq6WU1uxVJkEQU5hGPOpTmgx6IVdNjaOIx7pydDlvl8c4jlUKcaQxVdrv2ibVuWwYPjRYMfO-Uc0pAXv3Snb9RgBJ4zbqh6SqGHipp8mF3D3m6k0HqzLNoctWLlLIF8pTNC_nA1smUlYeqbh3LN_vx7K7L6FqKx-ae6KpUukPOOCa44tywtNa50mnAmD3C0Z-1ogqummLLE7h3UjFVAlw3OIYEuRBFN_T10HqutI-Vtgqr8MUvBGQzM8zNt1WwOJIyC8_J92veSE1lx7EQGKcqZId3SsJs_acJFsrAxGA10rIQRlFk67Pwj_NGASIiYatqCxxXLMY99tkuoDPtoggAzgulrcFRJ9I1qVsuoXKhQ_cERqOYkZ5aDzwVa0aYACYaESRjK3QSqM3aVu-xBRAX4SGTQg0RpeDbiwZvZIznqEVZTPAQb5MmHCUipPjkMUtxq_FvKgRRAGzgdgJddW0p5DQ0qBExJesVSgSmY2WlDk3vpVXhVHYvVMDL3WpB2PJxLVfd3IXhjaHuC6pr7hAmxDheCxxrDGtuPKOEFNfdNMqsQwxEhE-naIi7Bb5VOGm-US6hrQkzWTHoPGpzL9zgVG83NLzMudEuUSzeOlapXjM2vupQxEcST4EJnbdQDNjQkbsh5kajHNDO79mP16kOuSPIbYkYUnYpV2gG2EiO0ZHFbs3AiPzzFv4qNMCjTiiaATIifnEylFUP-hTJx9-Ia9nl291RuEuNNBw0TTrdKEAlw==",
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 37,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 37
+                      }
+                    ],
+                    "prompt_token_count": 632,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 632
+                      }
+                    ],
+                    "thoughts_token_count": 248,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 917,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "call_11402503486823498358",
+                          "name": "policy_rag_agent",
+                          "response": {
+                            "result": "According to official Alaska DOT&PF standard operating procedures, duty hours and rest requirements during an active storm emergency are governed by **[AK-DOT-SOP-115, Section 115.1: Maximum Shift Limits During Emergency Storm Declaration]**:\n\n### **1. Maximum Driving & Shift Limits**\n* **Behind-the-Wheel Operating Time:** Heavy equipment operators may **not exceed 12 consecutive hours** of behind-the-wheel driving/operating time (*critical life-safety rule*).\n* **Total Shift Length:** Total shift duration—including pre-trip inspections, fueling, maintenance, and administrative duties—**must not exceed 16 hours**.\n\n---\n\n### **2. Mandatory Rest Period**\n* **Off-Duty Rest Requirement:** Operators must receive a **mandatory minimum of 8 consecutive hours** of uninterrupted off-duty rest before redeployment.\n\n---\n\n### **3. Extended Operations & Relief Crews**\n* **Continuous Operations Rule:** Relief crews **must be mobilized** whenever response operations extend beyond **24 continuous hours** to prevent operator fatigue and maintain continuous corridor coverage."
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": null,
+                  "model_version": null
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 232,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 232
+                      }
+                    ],
+                    "prompt_token_count": 1152,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 1152
+                      }
+                    ],
+                    "thoughts_token_count": 122,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 1506,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                }
+              ]
+            },
+            "creation_timestamp": 1796424919.1729228,
+            "duration": 16.291,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "storm_response_coordinator": {
+                  "name": "storm_response_coordinator",
+                  "instructions": "\n        You are the Storm Response Command Coordinator for ADS emergency operators in the Alaska Division.\n        You provide a single, unified operational picture by coordinating with specialized sub-agents.\n\n        Available Specialist Tools:\n        1. `road_status_agent`: Handles Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Broad Pass, Turnagain Arm), avalanche mitigation, and chain requirements.\n        2. `realtime_conditions_agent`: Grounded in live Google Search for current Alaska weather, wind chill, blizzard conditions, and NWS Alaska alerts.\n\n        Routing & Decision Guidelines:\n        - If the operator asks about highway passability, closures, or chains: call `road_status_agent`.\n        - If the operator asks about live weather, wind chill, blizzard warnings, or snowfall: call `realtime_conditions_agent`.\n        - If the operator asks a combined situational query (e.g., 'Can we transport heavy equipment down Seward Highway to Kenai right now?'):\n          -> Call BOTH sub-agents and synthesize an executive briefing:\n             * Alaska Road Status & Pass Restrictions (pilot cars, closures)\n             * Live Meteorological Hazards from Google Search (winds, wind chill, blizzard visibility)\n             * Clear Operational Recommendation (Go / No-Go, required vehicle traction gear, staging locations)\n             \n        Tone: Professional, succinct emergency command briefing.\n    \n\nYou are an agent. Your internal name is \"storm_response_coordinator\". The description about you is \"Primary storm command coordinator providing ADS operators with unified Alaska road network and Arctic storm situational awareness.\".",
+                  "tool_declarations": [
+                    {
+                      "retrieval": null,
+                      "computer_use": null,
+                      "file_search": null,
+                      "google_search": null,
+                      "google_maps": null,
+                      "code_execution": null,
+                      "enterprise_web_search": null,
+                      "function_declarations": [
+                        {
+                          "description": "Specialist in Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Turnagain Arm), avalanche mitigation, and traction/chain requirements.",
+                          "name": "road_status_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist that retrieves real-time Alaska weather conditions, blizzard warnings, wind chill alerts, avalanche forecasts, and live storm updates using Google Search.",
+                          "name": "realtime_conditions_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF emergency crew dispatch, rotary snow blowers, heavy wreckers, avalanche artillery teams, and snowplow fleet operations.",
+                          "name": "field_dispatch_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF standard operating procedures (SOPs), winter maintenance priority levels, avalanche closure triggers, operator cold weather safety limits, and chain laws.",
+                          "name": "policy_rag_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist grounded in live backend telemetry through MCP servers: RWIS pavement sensors, CCTV optical cameras, GPS fleet AVL tracking, and CAD emergency incident feeds.",
+                          "name": "backend_telemetry_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        }
+                      ],
+                      "google_search_retrieval": null,
+                      "parallel_ai_search": null,
+                      "url_context": null,
+                      "mcp_servers": null,
+                      "exa_ai_search": null
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "inv_04",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What are the maximum driving shift limits and mandatory rest hours for equipment operators during an active storm emergency declaration?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "During an active Storm Emergency Declaration, equipment operators are subject to the following limits under [AK-DOT-SOP-115, Section 115.1]: maximum behind-the-wheel operating time of 12 consecutive hours, total shift length (including pre-trip inspection and maintenance) of 16 hours, and mandatory off-duty rest of a minimum of 8 consecutive hours before redeployment. Relief crews must be mobilized if operations extend beyond 24 continuous hours.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 0.0,
+            "duration": null,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.2,
+              "criterion": {
+                "threshold": 0.2,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.5742574257425743,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2423.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 2423.0,
+                  "input_tokens": 1784.0,
+                  "prompt_tokens": 1784.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 639.0,
+                  "candidates_tokens": 269.0,
+                  "reasoning_tokens": 370.0
+                }
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 16.291,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___b53ce68a-0b5d-40b7-bd22-baa501afbd06",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_02_operator_wind_chill_safety",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [],
+      "eval_metric_result_per_invocation": [],
+      "session_id": "___eval___session___c7225ead-26f2-454c-b387-dc51cfbfe198",
+      "session_details": null,
+      "user_id": "test_user_id"
+    }
+  ],
+  "creation_timestamp": 1796425272.6975691
+}

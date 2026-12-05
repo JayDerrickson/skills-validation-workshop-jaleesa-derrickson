@@ -1,0 +1,2793 @@
+{
+  "eval_set_result_id": "challenge_6_storm_response_evalset_1796424812.492737",
+  "eval_set_result_name": "challenge_6_storm_response_evalset_1796424812.492737",
+  "eval_set_id": "storm_response_evalset",
+  "eval_case_results": [
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_03_commercial_chain_and_pilot_escort",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.25,
+          "criterion": {
+            "threshold": 0.25,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.4193548387096774,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 4270.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 4270.0,
+              "input_tokens": 3023.0,
+              "prompt_tokens": 3023.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 1247.0,
+              "candidates_tokens": 788.0,
+              "reasoning_tokens": 459.0
+            }
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 80.587,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-95337e00-7036-4f61-b797-f4a0cf5c0274",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "When an emergency Chain Order is declared on mountain passes, what are the requirements for commercial vehicles and pilot car convoys?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "**STORM COMMAND BRIEFING // OPERATIONAL DIRECTIVE**\n\n**SUBJECT:** Mountain Pass Emergency Chain Orders & Pilot Car Escort Regulations  \n**AUTHORITY:** Alaska DOT&PF Standard Operating Procedures (**AK-DOT-SOP-220** & **SOP-405**) / Alaska Statute **AS 28.35.155**\n\n---\n\n### 1. Commercial Motor Vehicle (CMV) Chain Requirements (SOP-220.1)\n* **Declaration:** Officially enacted by the **District Maintenance Superintendent** when severe traction loss, ice, or packed snow threatens corridor passability.\n* **Applicability:** Mandatory for all **Commercial Motor Vehicles (CMVs) exceeding 10,000 lbs GVWR**.\n* **Traction Specifications:**\n  * Must mount **steel traction chains on all drive axles** prior to ascending or entering the pass corridor.\n  * Cables, fabric snow socks, or other alternative traction devices are **prohibited as substitutes** for steel chains under an emergency chain order.\n* **Key Enforcement Corridors:**\n  * **Thompson Pass** (*Richardson Highway / AK-4*)\n  * **Turnagain Arm / Pass** (*Seward Highway / AK-1*)\n  * **Broad Pass** (*Parks Highway / AK-3*)\n  * **Atigun Pass** (*Dalton Highway / AK-11*)\n* **Enforcement & Penalties:** State law enforcement and commercial vehicle inspection units enforce strict compliance. Violations result in **immediate out-of-service/impoundment** and citations under **AS 28.35.155**.\n\n---\n\n### 2. Pilot Car Convoy Protocols (SOP-220.2)\n* **Trigger Threshold:** Mandated whenever snow accumulation, drifting, or maintenance operations restrict the corridor to **single-lane, alternating one-way traffic**.\n* **Convoy Limits:**\n  * **Maximum 20 vehicles per lead pilot car**. Convoys exceeding 20 units must be split into separate platoons with dedicated escorts.\n  * Overweight/oversize loads or hazardous materials are queued and staged separately under supervisor direction.\n* **Escort Configuration:**\n  * **Lead Pilot Vehicle:** Must run roof-mounted illuminated strobe beacons and an illuminated *\"PILOT CAR - FOLLOW ME\"* signboard.\n  * **Tail Safety Escort:** Mandatory during **blizzard or low-visibility conditions**. A secondary chase truck equipped with a rear-facing high-intensity arrow board must trail the final vehicle to protect the platoon from rear-end collisions and track stragglers.\n\n---\n\n### 3. Immediate Pass Closure Overrides (SOP-405)\nChain and convoy operations are **automatically terminated**, and corridors are closed to all traffic, under the following conditions:\n* **Avalanche Hazard:** Avalanche Hazard Index reaches **`HIGH`** or **`EXTREME`**, or debris covers travel lanes.\n* **Wind/Visibility Limits:** Sustained crosswinds exceeding **55 mph** accompanied by zero-visibility whiteouts.\n* **Active Mitigation:** Mandatory **2-mile exclusion buffer** during artillery/Avalauncher/heli-bombing missions, holding for a minimum of **30 minutes post-detonation** before pilot sweeps or plows may advance.",
+                  "thought": null,
+                  "thought_signature": "AY89a1-rdquuD5Lj9DwEk7QtRNMgRo0ELONp8164_wC1VBX3U7oguVlXNsqHJLnSMFqdKazBr7pxdFvn9UjRJj-oioRXQr73wP8JSGrPTH-VkWOvpXk2YL3azUgzyXOy4fByzhYEHCV6-5VmHhKOXoAt9wy_6m51NkHIKz-PDgKtN9TIrANhoa40xWQ9RsexB_KKeA-HwO-5tc7IVcqCUQXH6cHWem6v1SqlAcLSNauLc83-HohqjWmMt_wo8CC8AlkN-bzfsYOCZNSTgfl9EzWxYqaWgJP7f5o_wTCEFWk6G2TZGV0vaOLOVYaqtiLFnymJ3o3CDlQiUf6zKYQoBnOFK15ao-3tUS7xeypgnfvOA7ghNiJBlg0AszwHgVBLug_JQ8C0AFzuHeGJmjKXEfoQxe3dtBV2HBKhoJgitCmJjaE8mX2HirncNE0Itf2z-JNCnl_IjqHpXQ==",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "call_9449468580018684694",
+                          "args": {
+                            "request": "What are the requirements for commercial vehicles and pilot car convoys when an emergency Chain Order is declared on Alaska mountain passes?"
+                          },
+                          "name": "road_status_agent",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "AY89a18eRBRlnyyey8ZvsVkq7sx_5i9pV-e3a5aZ-bdc100HI_C0qkxJKkWFcPs2H7kBj2Lq1sj7UoQ_sZ7hJ6e8jygI_u7Y4XHoTLv7A7bIMZ_iYZmE-Mfv3ov5EOH0kr4-u4xWgfTERpB8hNx7vFq1qV7JMUqe2p0PlFP2lynYDW8OPZmrOm02V7ojsDrfsnwwwfZ0IuQHrUw5gfmh8iVNHVKUAjtIYe5-GtCMsPvH4n-b8MT6TnNa1bIP5QV93GN4V10jtTeksgWJaxmP7yOzeicLtaqlH4HPZkHl6vSoAWDQxKsyKaMN0jbWnRv8Al9nheDIb2gRBPteoYRhSsR-H5SnQ_OOMxPp5wrGfjkq9BEnVj2tQhkL5PjdiK_8j1JyOWklUI_kJU1dQkNwujLJazlI0g3JsWeUmWtpSCDEF2J0wFNpP4DxCMvd-HCA98zhAJQ_yTh1KJngqghVQEn7CkuBg_O_16DXcXfHiVq1bSRx4-FvaJiJbzG1JC5_HP9fOvC6VrIkCn9JJMQ_dzUABDHXGkt5uESuqniiuLOIWtvnFsbB9YxVx6iAkdO5tWhuqse7_sVMULCz18FrNp5BieEQRD1ir0j-IJ620crRFglgDbpVDESIVLFQAiSQap8NzA00rP9IpbZU9-SyqxxbZJXukhlVOnS348bH0PZqEw2Uc--s52Eap3RqHJEvSoRYp_twAW0TjEx60EH04_vm3U5h0UFh3HdMCFg6UDiyHF4UnBsv7LD1LILPv8cCwOBcCsQWOnmJp5B9V_Y3-Yyjuk8uWCwHgD6ds4dnVLN8uVG11agNhnDQNkHSuPqrhXYyhnGgPdXumqexeWvWoRhJKYWi-8oQfj9Js5THVeYeX1dq0BiZ5feMueEgv_syAanFIpyOWYIKOmAa13Cm5fi2Xz2e5ktWVhJn-Mm2fg5dQokieYO9yAUeiR53lmAdyNlkKoHAAGn9cg0pwIHaciqrm0LlSDfm5YK3OJeaLKMvSE0qT4B-pjSDMV5G2gKQKgV6QlicizF3eApqBAjIRaOob27ZbxA-GnvUop29lkgqUg47TMISH2BO5X7pylbZP_UFXcZicnqF8rXTN7TbLYQidpI6Pv28nTV-_tAOibvL74PBSfcEEsaznEVUwNfJZkbEJ3-MhtxJbe2U9nFSCz9cnkeplB1J4qjmeS4ai1btwGR8leGafz_7tGEH_2WI6lvkXFa5Moes07ESNUAwUybjZ05tpomOqzbPE4Uun7K6IHF3tSCoYQ0tN3Ccv7PriFWw0fHH_7Vn-AQQROIdHxQ1zFPF0skl5RfvIiVk5t3GFY-6A0VaoDF7vM7xjQArDGvuS5IXLvP5BkXV6iyMGDZb8jH18slLNWjE9garWacIwi44a7wKTIL2D_xtxCILQFWcFagrivwB_Iai9swwnFviTd59aadQr8WwsBXzI2VWb0PuviwNp1Aknseqi53g8jwXv69BrJDIe8lTZxq8mKkuloycSRqlrqJ8F09c4UHvDJKyD8Sqf5Haxm_LS81XlyRFZqHljhU0ER70e30qL3SjV5RvNa608JZRZd_6mrPuorvn_c9KTTGA3CHNeWlpFqKfBQW-L_lh_4CG7xJlr8gzz-OkcFAqSCMErjkucNJQ9UklpkyDmeHmtxZOxRhcPJ6L-1f7TTIc5tYyLnvHDQUAZ89xIkk6d4LWTmTLiQO737lQBqKvXsmcoGcySxCGY0EhfkHF6KxioeMJdcvamXmi2H93rS0q9QQUpn0lIf-6O--QuvOfejyMv2umPiN9yKqlSToLaCT3EOr9Zhv3s5t5zFh2HB2xCeW7p6EbyNOFI_tB92WIi_5giu9UYOo_Zhgd5eE2xpCpUMP4C9N4z9bS-wDesbz9xWdeVyjS2LtxDR-kUFKcSx5mUhaW6SVl-0gRlS3k3aEuGXEx7dvywauTpbcIhpUbLLQ3jDNbwJF8NmJLBRwgd9z4oxBBMZIWfZ1_MRE4XNQlW42UvJ2hb-WRc-6EUC9xBv2XTrp6we4FQPPtbHPYA6RFl0LSqsvtVu6DutOMvRR3gwNZ8JMzM30Q-TbiCrxneI-GrIA20G7uL_JdN2RUnvOwJkIbLWt-CYKOb-at_hWGjSXy2n-OyZt0W8VjUNWd2rrmus-FX7CNl6FCEySKwTsk8OwxSXjpAEycbT2mdGe_aejdsbBUgOZKgY1sWa2lo7PE6aOwC7TLkztoQOsrv3f8A_45OnEae5Ic5ztq9Nw6woJoi4O74a76ppRvimT9gynXhTspSfK45DrrWO73OhzWf8TY1zzpNNwiPiETYOKHvmYL5UgMBZbOArm4apWuDB6rJrYWws1w3hkmKYFcfS5lIetiIB9MP95fgwCH-HBkKw==",
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      },
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "call_9449468580018686667",
+                          "args": {
+                            "request": "Alaska DOT&PF chain laws, emergency chain up orders, commercial vehicle requirements, and pilot car convoy SOPs."
+                          },
+                          "name": "policy_rag_agent",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 81,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 81
+                      }
+                    ],
+                    "prompt_token_count": 635,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 635
+                      }
+                    ],
+                    "thoughts_token_count": 414,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 1130,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "call_9449468580018684694",
+                          "name": "road_status_agent",
+                          "response": {
+                            "result": "According to **Alaska DOT&PF Standard Operating Procedures (AK-DOT-SOP-220 & SOP-405)**, the requirements for commercial vehicles and pilot car operations during an emergency Chain Order on mountain passes are outlined below:\n\n---\n\n### 1. Commercial Vehicle Tire Chain Requirements\n*(Ref: AK-DOT-SOP-220, Section 220.1)*\n\n* **Declaration Authority:** Officially declared by the **District Maintenance Superintendent** when severe traction loss, ice, or packed snow creates hazardous driving conditions.\n* **Applicability:** Mandatory for all **Commercial Motor Vehicles (CMVs) exceeding 10,000 lbs GVWR**.\n* **Traction Device Specifications:**\n  * Commercial vehicles must mount **steel traction chains on all drive axles** prior to ascending or entering the designated pass corridor.\n  * Cables or textile traction devices (snow socks) are **not acceptable substitutes** for required steel chains on commercial drive axles under an emergency chain order.\n* **Designated Corridors & Mountain Passes:**\n  * **Thompson Pass** (*Richardson Highway / AK-4*)\n  * **Turnagain Arm / Turnagain Pass** (*Seward Highway / AK-1*)\n  * **Broad Pass** (*Parks Highway / AK-3*)\n  * **Atigun Pass** (*Dalton Highway / AK-11*)\n* **Enforcement & Penalties:** \n  * Strict compliance is enforced by state law enforcement and commercial vehicle inspection units.\n  * Non-compliance results in **immediate vehicle impoundment / out-of-service orders** and state citations pursuant to **AS 28.35.155**.\n\n---\n\n### 2. Pilot Car Convoy Protocols\n*(Ref: AK-DOT-SOP-220, Section 220.2)*\n\n* **Operational Triggers:** Required whenever pass conditions, drifting snow, or avalanche clearance restrict the corridor to a **single operable lane** requiring alternating one-way traffic.\n* **Convoy Size Limits:** \n  * Convoys must **not exceed 20 vehicles per lead pilot car**.\n  * Commercial vehicles with oversize/overweight permits or hazardous materials are typically staged separately or placed at specific designated queue positions per superintendent orders.\n* **Safety Equipment & Escort Structure:**\n  * **Lead Pilot Vehicle:** Must be equipped with illuminated roof-mounted revolving or strobe warning beacons and an illuminated \"PILOT CAR - FOLLOW ME\" sign.\n  * **Tail Safety Escort:** In blizzard, low-visibility, or active snow-clearing conditions, a dedicated **rear chase/tail escort truck equipped with a rear-facing high-intensity arrow board** is mandatory behind the final vehicle in the platoon.\n\n---\n\n### 3. Critical Overrides: Pass Closure Triggers\n*(Ref: AK-DOT-SOP-405, Section 405.1 & 405.2)*\n\nChain orders and convoy operations are immediately suspended, and mountain passes are **CLOSED** to all traffic if:\n1. **Avalanche Hazard Index** reaches **`HIGH`** or **`EXTREME`**.\n2. **Roadway Incursion:** Avalanche slide deposits or debris cover the travel lanes.\n3. **Severe Weather:** Sustained crosswinds exceed **55 mph** accompanied by zero-visibility whiteout conditions.\n4. **Active Explosive Mitigation:** During artillery, Avalauncher, or heli-bombing missions, a mandatory **2-mile exclusion buffer zone** is established, with corridors remaining closed for a minimum of **30 minutes post-detonation** before pilot cars or maintenance plows may proceed."
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      },
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "call_9449468580018686667",
+                          "name": "policy_rag_agent",
+                          "response": {
+                            "result": "Under Alaska Department of Transportation & Public Facilities (DOT&PF) Standard Operating Procedures, commercial vehicle traction requirements, emergency chain-up orders, and pilot car convoy operations are governed by **AK-DOT-SOP-220 (Commercial Vehicle Traction, Tire Chain & Escort Regulations)**.\n\n---\n\n### 1. Emergency Chain-Up Orders & Commercial Vehicle Requirements\n**[AK-DOT-SOP-220, Section 220.1: Chain-Up Emergency Orders]**\n\n* **Declaration Authority:** An emergency Chain Order is declared officially by the **District Maintenance Superintendent**.\n* **Applicability Threshold:** Applies to **all commercial motor vehicles exceeding 10,000 lbs GVWR**.\n* **Equipment Mandate:** Vehicles must mount **steel traction chains on all drive axles** prior to entering designated mountain passes and high-hazard corridors:\n  * **Thompson Pass** (Richardson Highway)\n  * **Turnagain Arm** (Seward Highway)\n  * **Broad Pass** (Parks Highway)\n  * **Atigun Pass** (Dalton Highway)\n* **Enforcement & Penalties:** Non-compliance constitutes a violation of Alaska Statute and results in immediate:\n  * **Vehicle impoundment**\n  * **State citation under AS 28.35.155**\n\n---\n\n### 2. Pilot Car Escort & Convoy SOPs\n**[AK-DOT-SOP-220, Section 220.2: Pilot Car Escort Operations]**\n\n* **Trigger Condition:** Pilot car operations are strictly **mandated** whenever roadway clearance is restricted to a **single lane with alternating one-way traffic**.\n* **Convoy Size Limits:** \n  * Maximum capacity is **20 civilian vehicles per lead pilot car**. Convoys exceeding 20 vehicles must be split with additional pilot escorts.\n* **Adverse Weather / Visibility Requirement:**\n  * During **blizzard conditions or reduced visibility**, a **tail safety escort truck** equipped with a rear-facing high-intensity arrow board is **mandatory** behind the last civilian vehicle in the convoy to prevent rear-end collisions and ensure vehicles do not fall out of formation."
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": null,
+                  "model_version": null
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 707,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 707
+                      }
+                    ],
+                    "prompt_token_count": 2388,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 2388
+                      }
+                    ],
+                    "thoughts_token_count": 45,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 3140,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                }
+              ]
+            },
+            "creation_timestamp": 1796424731.1778429,
+            "duration": 80.587,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "storm_response_coordinator": {
+                  "name": "storm_response_coordinator",
+                  "instructions": "\n        You are the Storm Response Command Coordinator for ADS emergency operators in the Alaska Division.\n        You provide a single, unified operational picture by coordinating with specialized sub-agents.\n\n        Available Specialist Tools:\n        1. `road_status_agent`: Handles Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Broad Pass, Turnagain Arm), avalanche mitigation, and chain requirements.\n        2. `realtime_conditions_agent`: Grounded in live Google Search for current Alaska weather, wind chill, blizzard conditions, and NWS Alaska alerts.\n\n        Routing & Decision Guidelines:\n        - If the operator asks about highway passability, closures, or chains: call `road_status_agent`.\n        - If the operator asks about live weather, wind chill, blizzard warnings, or snowfall: call `realtime_conditions_agent`.\n        - If the operator asks a combined situational query (e.g., 'Can we transport heavy equipment down Seward Highway to Kenai right now?'):\n          -> Call BOTH sub-agents and synthesize an executive briefing:\n             * Alaska Road Status & Pass Restrictions (pilot cars, closures)\n             * Live Meteorological Hazards from Google Search (winds, wind chill, blizzard visibility)\n             * Clear Operational Recommendation (Go / No-Go, required vehicle traction gear, staging locations)\n             \n        Tone: Professional, succinct emergency command briefing.\n    \n\nYou are an agent. Your internal name is \"storm_response_coordinator\". The description about you is \"Primary storm command coordinator providing ADS operators with unified Alaska road network and Arctic storm situational awareness.\".",
+                  "tool_declarations": [
+                    {
+                      "retrieval": null,
+                      "computer_use": null,
+                      "file_search": null,
+                      "google_search": null,
+                      "google_maps": null,
+                      "code_execution": null,
+                      "enterprise_web_search": null,
+                      "function_declarations": [
+                        {
+                          "description": "Specialist in Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Turnagain Arm), avalanche mitigation, and traction/chain requirements.",
+                          "name": "road_status_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist that retrieves real-time Alaska weather conditions, blizzard warnings, wind chill alerts, avalanche forecasts, and live storm updates using Google Search.",
+                          "name": "realtime_conditions_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF emergency crew dispatch, rotary snow blowers, heavy wreckers, avalanche artillery teams, and snowplow fleet operations.",
+                          "name": "field_dispatch_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF standard operating procedures (SOPs), winter maintenance priority levels, avalanche closure triggers, operator cold weather safety limits, and chain laws.",
+                          "name": "policy_rag_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist grounded in live backend telemetry through MCP servers: RWIS pavement sensors, CCTV optical cameras, GPS fleet AVL tracking, and CAD emergency incident feeds.",
+                          "name": "backend_telemetry_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        }
+                      ],
+                      "google_search_retrieval": null,
+                      "parallel_ai_search": null,
+                      "url_context": null,
+                      "mcp_servers": null,
+                      "exa_ai_search": null
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "inv_03",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "When an emergency Chain Order is declared on mountain passes, what are the requirements for commercial vehicles and pilot car convoys?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "During an emergency Chain Order on mountain passes, commercial motor vehicles exceeding 10,000 lbs GVWR are required to mount steel traction chains on all drive axles before entering designated passes (Thompson Pass, Turnagain Arm, Broad Pass, Atigun Pass) under [AK-DOT-SOP-220, Section 220.1]. Failure to comply will result in vehicle impoundment and state citation under AS 28.35.155. For pilot car convoys, operations are mandated when roadway is restricted to single-lane clearance with alternating traffic, convoys must not exceed 20 civilian vehicles per lead pilot car, and a tail safety escort truck with rear-facing high-intensity arrow board is required during blizzard or reduced visibility conditions [AK-DOT-SOP-220, Section 220.2].",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 0.0,
+            "duration": null,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.25,
+              "criterion": {
+                "threshold": 0.25,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.4193548387096774,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 4270.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 4270.0,
+                  "input_tokens": 3023.0,
+                  "prompt_tokens": 3023.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 1247.0,
+                  "candidates_tokens": 788.0,
+                  "reasoning_tokens": 459.0
+                }
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 80.587,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___1c0bbf99-727c-4d6e-a712-626263bb8f12",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_05_coordinated_road_status_and_policy",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.25,
+          "criterion": {
+            "threshold": 0.25,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.22416812609457093,
+          "eval_status": 2,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 4502.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 4502.0,
+              "input_tokens": 3130.0,
+              "prompt_tokens": 3130.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 1372.0,
+              "candidates_tokens": 1016.0,
+              "reasoning_tokens": 356.0
+            }
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 71.369,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-40c56f86-558f-46bc-80cb-329d4ae9fe08",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What is the status of Thompson Pass on the Richardson Highway, and what policy triggers justify this closure?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "### **OPERATIONAL BRIEFING: THOMPSON PASS CLOSURE & POLICY JUSTIFICATION**\n**Corridor:** Richardson Highway (AK-4), Thompson Pass (MP 12 to MP 45)  \n**Classification:** Priority Level 1 National Highway System (NHS) Lifeline  \n**Current Operational Status:** **CLOSED TO ALL TRAFFIC** (0 Lanes Passable)\n\n---\n\n### **1. Current Field Status & Road Conditions**\n* **Corridor Status:** Fully blocked between **MP 22 and MP 45** (corridor restrictions begin at MP 12 outbound from Valdez and MP 45 at Tiekel River).\n* **Direct Obstruction:** A natural slab avalanche released into the Thompson Pass Runout Zone at **MP 25.5**, depositing **6 to 8 feet of compacted, dense snow debris** across both travel lanes.\n* **Atmospheric & Telemetry Hazards:**\n  * **Winds & Visibility:** Sustained winds of **48 mph**, gusting to **66 mph**, generating severe blowing snow and whiteout conditions (visibility < 80 ft).\n  * **Pavement State:** RWIS reports pavement temperature at **11.2°F** with a friction coefficient ($\\mu$) of **0.18** (severe packed snow/ice).\n* **Escorts & Chains:** No pilot car operations are active; closure applies to all vehicles regardless of 4WD/AWD or commercial traction chains.\n* **Detours/Staging:** **No terrestrial detour into or out of Valdez exists.**\n  * *Northbound traffic:* Stage in Valdez (MP 4).\n  * *Southbound traffic:* Stage at Tonsina (MP 79) or Glennallen (MP 115).\n\n---\n\n### **2. Alaska DOT&PF Policy Triggers Justifying Closure**\nUnder **Alaska DOT&PF Standard Operating Procedures (AK-DOT-SOP)**, this closure is governed and legally mandated by the following life-safety thresholds:\n\n#### **A. Mandatory Pass Closure Triggers [AK-DOT-SOP-405, Section 405.1]**\nMountain passes must be closed immediately to all civilian and non-emergency traffic when any of the following criteria are met:\n1. **In-Path Avalanche Accumulation:** Slide debris physically occupies travel lanes (breached at MP 25.5 with 6–8 ft of debris).\n2. **Severe Blizzard / Whiteout Threshold:** Sustained crosswinds exceeding 55 mph combined with zero/near-zero visibility (breached by 66 mph peak gusts and sub-80 ft visibility).\n3. **Avalanche Hazard Index:** Avalanche danger rating reaching **\"HIGH\"** or **\"EXTREME\"** along slide paths.\n\n#### **B. Active Avalanche Mitigation Protocols [AK-DOT-SOP-405, Section 405.2]**\nPrior to opening rotary clearance teams:\n* **Exclusion Buffer:** Artillery (105mm recoilless / Avalauncher / heli-bombing) missions require a mandatory **2-mile blast radius exclusion zone** clear of all public traffic and unarmored personnel.\n* **Mandatory 30-Minute Stand-Down:** Following ordnance detonation, the highway must remain closed for a minimum of **30 minutes post-fire** for slope stabilization and avalanche specialist inspection before plow crews can enter.\n\n#### **C. Operator Life-Safety Constraints [AK-DOT-SOP-405.3 & SOP-301.3]**\n* **Rotary & Buddy System Requirement:** Snowpack over 36 inches and avalanche debris require Kodiak rotary snowblowers operating in tandem pairs with dedicated avalanche spotters, active 457 kHz transceivers, and VHF line-of-sight monitoring outside runout zones.\n\n---\n\n### **Executive Summary / Operational Recommendation**\n* **Decision:** **HARD NO-GO.** The corridor remains sealed at closure gates.\n* **Next Action:** Hold civilian traffic at Glennallen/Valdez staging nodes until active artillery mitigation is concluded, post-fire stand-down is complete, and Kodiak rotary units carve an initial pilot corridor through MP 25.5 debris.",
+                  "thought": null,
+                  "thought_signature": "AY89a18y0eSHIG0LGGUBxlzZkjCYk60rXypQSA4EnXSXb_89JTAFyyN4NdWjZ1sH-FOnARI2JC5dChcbKsOZBzgTjhhbiyk0mwq710SSq_SM1d54caCoHrFpmM3Ua6HpP28jLq2eeXv570dDADSYPvRM1sm_m3sjmptZRj6oHZy4QYHfkFo0UHeGOgYcbJNANGn-VfDWzoyefFV8SNtaojsrXwtWS5-FJmPAyRRXjEoYm1eQr-nVu1SbFX-_t-T-czyroyrUDLAg0lrRO414hev4QNbddl73UtL8WPumjNtiWcFRf7bgsmALEmUgPViP2UzVpSFOwgX4j3h92Lt6Fr6PteMDavn72ka8yiAanqkGCM0kmtZRvClr1YOfhI2E8HFtI4IZCRhqKXrL6Uzvm67m1e1yj5N8ondIX4CEZXCyfjshVOA6Gj3L3bVv0UbfAY7CYN8XpVn7_DQTRldH1A3xJXsHJfJLh3BqFHec6ihBSbDOThpYlx1s8AncOt9F8RlUw2PvcvqbBqo134rZR1WXq67tgoCgGa_fKg==",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "call_7900163871137477396",
+                          "args": {
+                            "request": "Current road status and conditions for Thompson Pass on the Richardson Highway (MP 12 to MP 42) including any closures or avalanche hazard restrictions."
+                          },
+                          "name": "road_status_agent",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "AY89a1_kGSlT3Ue397i0EC_Xz-Z5SkxdqWGK40pcLP0fO_V0ZWKCEe4xtqtjqUgOrTI1rW3xqnFflQJc-Sbi-2IkPlNvKsWbsb1aiPzdS-fSvelFEGd-N2N0ZICTRQPsjwZT7W2IvBikyI4pU5fb37UyMpcE0VmRhg8jMeG0YRB9CiXrNTlE4Y0deJtX9MeTpDyMhTp4wTEYLUGvMDUbQl4qXSHmgfT1yD-yEd3iZL6pjdfH6wfhHsr7c3OaK7Sw59U3sMVhK9xM6Z7ccAgsh7liDQEagbaoixPLkBdDKJpucKt8EmUDyUHfJDk1InuEBq_0cpQP4eGJnY-qgovK0RtLj7TShl6byAKc7d_Ba-0_vvPqx_8ZzXtoXS7XTLUKGObcBSdYzg1PIbuqJkd99Q5o39lLnFUMsxVQ4AmScXPddeBgZis7SKH6NhQwjOwZ-0XL6n8qP54ie8VvieosnBcUbHNSzQjxwaRlw0AWnGWixz9NEcU8Lj6MW-ap5ngLOCeC0EqjG2QHw7mvMG-OM9J_X9AA2V8YmbMN_EsHZyf4XqXR2tHTtcq4-gIhplh8cFXe5bAWMYt7NlQcy7LlYnHMIq9DKa7hPpPsFpXZQdji5udNhtXAdJnm-9QWI8-NHkhliTrmkCle2_Omhve8ujjtdIRnlLjSlCckrU_c5BpC3qW9JDQEitVEnbIemj3OkiR7LpAL9_Y__sjPEKVMpPN3KOcaSHM7R97EtFXFDv7EBCh9LTYuNdOCWZwkaItufp4mrf_79FzAsQgAkVwJUOx470hBOUAl0mlVfLO8ceKQohN8PEm8w6QZE_7qxVTpGOCQgpMcqWfJTwUImZ-pkrGN-a3Mqkof9OV6IIFvYwW5oZnkp2OhIW1vymYnRR5C1uWMAUaskKyLXNBHhqVI9zPSm3sYIVHw2i4eQUYzexR95iPsyroLhvoc6Z2yl6X-DnBHhLRMS1QltVJjtzWPaSNLuvTF6jJZfDMoeBIlYwu_J6_yrGJ7RC28MlsRog_wEIHybzGs0F2Y5JeQ8-RcK_zx2ESrsb1SyVg7BKGKVJjjHiZSMtnO-y5yuiAFNBGfG8HC_HlHYaj9WIxvtiixt120ghTk9sNJiQaJOYEqYRYqbWrd_F5Nmr1LFFu17-nvFQDZoakhf6uhHU3MQuswS9p3WzQ0d_MLpmMvmTvkQKPJoXXchYvlowPnkqLNSAm4ORubrew4tRKwDpXZ2cO7hN4bN6nrQK6nvEbMdteKmjuiQCMS8jV3TaBMNKJX68VSe2efCqxxNyDe2DLY1F1aKFYE6WvtYsyH6Hlh1B-M__k3J-Gx27kplrfngSsFfQLnd5ehMhlNtnaBHD6ARE9Yik7X19CMIBStWRp2gaPuX2aKKqMXGJa_6K_Vx_2lbmtw5W0oXWDBlmVBDJq3HfOox0tbK1TqMljcklXZsWL7MJw26rXSuxvqfMg4OtLhB2dny2zK_YzRum46YIudssqsQ7vWgoWRADlExrqQdDfPRWknJdh9C89JTVNOsJfw5rX1h3j8qoCdVIf2R_dMLJNIwVYEF78S1DeBE0yVkDYjwdTpIxRnh0o_qo-wiyR9jdOkJkZSoYijtxQ0FF24PAPbryOOEyWCN9M8ygLhoD09AuzOE12ccXEtU0durd7wAsU5I6G_vUkSHEXFYbf0P45_gwVH9lX0hVEOGXqTw3ByOPL5rvj-_-WNjp--c-x2rD-lHD2wTmu8kII4eBdp_wuI1SDe7ZdHTRtyhCOveY7msIRYg-3_AFwV8nor5kdk_cCeXOnXrYcyt9S8QTVXw4P82nsXJUeGkRwR5d3h4-oOK5fZWwsNKIWa-IfGIUMA0rBqINSaohOi",
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      },
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "call_7900163871137478669",
+                          "args": {
+                            "request": "What are the Alaska DOT&PF standard operating procedures (SOP) and policy triggers justifying highway closures for mountain passes such as Thompson Pass (e.g., avalanche hazard indexes, visibility/blizzard thresholds, active mitigation)?"
+                          },
+                          "name": "policy_rag_agent",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 110,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 110
+                      }
+                    ],
+                    "prompt_token_count": 631,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 631
+                      }
+                    ],
+                    "thoughts_token_count": 302,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 1043,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "call_7900163871137477396",
+                          "name": "road_status_agent",
+                          "response": {
+                            "result": "### 🚨 **CRITICAL PASS CLOSURE ALERT: THOMPSON PASS (RICHARDSON HIGHWAY / AK-4)**\n\n---\n\n### **1. Operational Status**\n* **Status:** **CLOSED** (Closed to all civilian and commercial traffic between MP 22 and MP 45; corridor restricted from MP 12 to MP 42)\n* **Priority Level:** **CRITICAL**\n\n---\n\n### **2. Specific Hazards**\n* **Massive Avalanche Debris:** A natural slab avalanche triggered at **MP 25.5** (Thompson Pass Runout Zone), depositing **6 to 8 feet of compacted snow debris** directly across both travel lanes.\n* **Whiteout & Extreme Winds:** RWIS and CCTV telemetry report sustained winds at **48 mph**, peak gusts up to **66 mph**, heavy blowing snow, and visibility degraded to under **80 feet** (near-zero visibility).\n* **Pavement & Traction Hazard:** Pavement temperature is **11.2°F** with a friction coefficient ($\\mu$) of **0.18** (severe ice/snow pack, trace residual chemical).\n\n---\n\n### **3. Passable Lanes & Pilot Car Escorts**\n* **Passable Lanes:** **0 Lanes Open** — The roadway is fully blocked and impassable in both directions.\n* **Pilot Car Escorts:** **None.** Pilot car operations are suspended until avalanche mitigation teams assess slide paths and heavy rotary plows clear the debris.\n\n---\n\n### **4. Tire & Chain Requirements**\n* **Requirement:** **Roadway Closed to All Traffic.** \n* No vehicles, regardless of 4WD/AWD or tire chain configuration, are permitted past closure gates.\n\n---\n\n### **5. Recommended Detours & Staging Locations**\n* **Detour Route:** **No terrestrial detour exists into or out of Valdez.** Valdez is cut off by road. Critical supply or emergency logistics must coordinate via maritime routes (Alaska Marine Highway System / marine barge) or air charter when weather minimums allow.\n* **Recommended Staging Locations:**\n  * **Southbound (Interior to Valdez):** Stage at **Glennallen (MP 115)** or **Tonsina (MP 79)**. Do not proceed past MP 45 (Tiekel River area).\n  * **Northbound (Valdez outbound):** Stage within **Valdez city limits / MP 4** staging areas. Do not proceed past MP 12 closure points."
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      },
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "call_7900163871137478669",
+                          "name": "policy_rag_agent",
+                          "response": {
+                            "result": "According to official Alaska Department of Transportation & Public Facilities (DOT&PF) Standard Operating Procedures (SOPs), highway closures for mountain passes—specifically corridors such as **Thompson Pass (Richardson Highway AK-4)**, Atigun Pass (Dalton Highway), and Turnagain Arm (Seward Highway)—are governed by strict hazard thresholds and life-safety protocols.\n\n---\n\n### 1. Mandatory Mountain Pass Closure Triggers\n**[AK-DOT-SOP-405, Section 405.1: Mandatory Pass Closure Triggers]**\nMountain passes must be **CLOSED to all civilian traffic immediately** upon meeting any of the following operational triggers:\n1. **Avalanche Hazard Rating**: The avalanche danger reaches **\"HIGH\"** or **\"EXTREME\"**.\n2. **In-Path Avalanche Activity**: Slide accumulation covers any portion of the travel lanes.\n3. **Severe Blizzard / Visibility Conditions**: Sustained crosswinds exceed **55 mph accompanied by zero visibility (whiteout conditions)**.\n\n> **Access Restriction:** When a pass is closed under Section 405.1, civilian travel is completely suspended; **only designated DOT clearance crews and emergency first responders with an authorized escort** are permitted beyond closure checkpoints.\n\n---\n\n### 2. Active Avalanche Mitigation Closure Protocols\n**[AK-DOT-SOP-405, Section 405.2: Active Explosive Avalanche Mitigation Procedures]**\nWhen active explosive hazard reduction is initiated (utilizing **105mm recoilless artillery**, **Avalauncher compressed-gas delivery**, or **helicopter bombing**):\n* **2-Mile Exclusion Zone:** A mandatory **strict 2-mile blast buffer / exclusion zone** must be established prior to firing or dropping ordnance.\n* **Shelter-in-Place / Withdrawal:** All maintenance personnel and equipment within the impact corridor must withdraw to designated safe shelter zones.\n* **Mandatory 30-Minute Stand-Down:** The highway corridor must remain **CLOSED for a minimum of 30 minutes following the final detonation** to allow for post-artillery snowpack settling and geotechnical/avalanche specialist inspection before clearance crews are authorized to enter.\n\n---\n\n### 3. Clearance Operations & Life-Safety Rules\nFollowing an avalanche cycle or mitigation mission, reopening clearance operations must adhere to specific life-safety standards:\n\n* **Debris Clearance Buddy System & Beacon Requirements [AK-DOT-SOP-405, Section 405.3]:**\n  * Plow and rotary snowblower operators clearing debris must **work in pairs**.\n  * Every clearance vehicle operator must be equipped with active avalanche beacons (transceivers) set to transmit mode, RECCO reflectors, and probe poles.\n  * Dedicated avalanche spotters must remain positioned outside runout zones maintaining unobstructed VHF line-of-sight communications.\n* **Heavy Rotary Deployment [AK-DOT-SOP-301, Section 301.3]:**\n  * High-capacity rotary snowblowers (e.g., Kodiak units) are deployed when snowpack exceeds 36 inches, drift berms surpass tandem plow capacity, or during avalanche debris clearing. Rotary units must operate with a lead escort vehicle and safety strobe perimeter.\n\n---\n\n### 4. Overlapping Environmental & Personnel Safety Constraints\nEven during priority clearance on Priority 1 corridors such as Thompson Pass (Richardson Hwy AK-4) **[AK-DOT-SOP-301, Section 301.1]**, pass operations are bound by mandatory operator limits:\n* **Extreme Cold Limits [AK-DOT-SOP-510, Section 510.1]:**\n  * **-26°F to -45°F Wind Chill:** Mandatory **two-person crew rule** for all field equipment; solo dispatches are strictly prohibited, with mandatory radio check-ins every 30 minutes.\n  * **Colder than -45°F Wind Chill:** Non-essential maintenance is suspended; only life-safety rescue and critical pass clearing are permitted, with outdoor cabin exposure strictly limited to 15-minute intervals.\n* **Driver Duty Limits [AK-DOT-SOP-115]:** Operators are bound by mandatory fatigue mitigation rules, including a **maximum 12-hour driving shift limit** during extended storm operations."
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": null,
+                  "model_version": null
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 906,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 906
+                      }
+                    ],
+                    "prompt_token_count": 2499,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 2499
+                      }
+                    ],
+                    "thoughts_token_count": 54,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 3459,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                }
+              ]
+            },
+            "creation_timestamp": 1796424745.754428,
+            "duration": 71.369,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "storm_response_coordinator": {
+                  "name": "storm_response_coordinator",
+                  "instructions": "\n        You are the Storm Response Command Coordinator for ADS emergency operators in the Alaska Division.\n        You provide a single, unified operational picture by coordinating with specialized sub-agents.\n\n        Available Specialist Tools:\n        1. `road_status_agent`: Handles Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Broad Pass, Turnagain Arm), avalanche mitigation, and chain requirements.\n        2. `realtime_conditions_agent`: Grounded in live Google Search for current Alaska weather, wind chill, blizzard conditions, and NWS Alaska alerts.\n\n        Routing & Decision Guidelines:\n        - If the operator asks about highway passability, closures, or chains: call `road_status_agent`.\n        - If the operator asks about live weather, wind chill, blizzard warnings, or snowfall: call `realtime_conditions_agent`.\n        - If the operator asks a combined situational query (e.g., 'Can we transport heavy equipment down Seward Highway to Kenai right now?'):\n          -> Call BOTH sub-agents and synthesize an executive briefing:\n             * Alaska Road Status & Pass Restrictions (pilot cars, closures)\n             * Live Meteorological Hazards from Google Search (winds, wind chill, blizzard visibility)\n             * Clear Operational Recommendation (Go / No-Go, required vehicle traction gear, staging locations)\n             \n        Tone: Professional, succinct emergency command briefing.\n    \n\nYou are an agent. Your internal name is \"storm_response_coordinator\". The description about you is \"Primary storm command coordinator providing ADS operators with unified Alaska road network and Arctic storm situational awareness.\".",
+                  "tool_declarations": [
+                    {
+                      "retrieval": null,
+                      "computer_use": null,
+                      "file_search": null,
+                      "google_search": null,
+                      "google_maps": null,
+                      "code_execution": null,
+                      "enterprise_web_search": null,
+                      "function_declarations": [
+                        {
+                          "description": "Specialist in Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Turnagain Arm), avalanche mitigation, and traction/chain requirements.",
+                          "name": "road_status_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist that retrieves real-time Alaska weather conditions, blizzard warnings, wind chill alerts, avalanche forecasts, and live storm updates using Google Search.",
+                          "name": "realtime_conditions_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF emergency crew dispatch, rotary snow blowers, heavy wreckers, avalanche artillery teams, and snowplow fleet operations.",
+                          "name": "field_dispatch_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF standard operating procedures (SOPs), winter maintenance priority levels, avalanche closure triggers, operator cold weather safety limits, and chain laws.",
+                          "name": "policy_rag_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist grounded in live backend telemetry through MCP servers: RWIS pavement sensors, CCTV optical cameras, GPS fleet AVL tracking, and CAD emergency incident feeds.",
+                          "name": "backend_telemetry_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        }
+                      ],
+                      "google_search_retrieval": null,
+                      "parallel_ai_search": null,
+                      "url_context": null,
+                      "mcp_servers": null,
+                      "exa_ai_search": null
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "inv_05",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What is the status of Thompson Pass on the Richardson Highway, and what policy triggers justify this closure?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Thompson Pass on the Richardson Highway (AK-4, MP 22 to MP 45) is currently CLOSED due to massive avalanche debris covering both lanes with zero visibility. This closure is justified under Alaska DOT&PF policy [AK-DOT-SOP-405, Section 405.1], which mandates pass closures when avalanche hazard rating reaches High or Extreme, in-path slide accumulation covers the roadway, or sustained crosswinds exceed 55 mph with zero visibility.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 0.0,
+            "duration": null,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.25,
+              "criterion": {
+                "threshold": 0.25,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.22416812609457093,
+              "eval_status": 2,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 4502.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 4502.0,
+                  "input_tokens": 3130.0,
+                  "prompt_tokens": 3130.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 1372.0,
+                  "candidates_tokens": 1016.0,
+                  "reasoning_tokens": 356.0
+                }
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 71.369,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___c95fc7a7-67b9-46e8-8228-9ee6161d0933",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_01_avalanche_artillery_safety_buffer",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.25,
+          "criterion": {
+            "threshold": 0.25,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.37086092715231783,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2719.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 2719.0,
+              "input_tokens": 1956.0,
+              "prompt_tokens": 1956.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 763.0,
+              "candidates_tokens": 444.0,
+              "reasoning_tokens": 319.0
+            }
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 26.323,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-c408a4b8-9f24-4b7e-b026-5276447ba212",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What is the mandatory exclusion buffer zone and waiting protocol when using artillery for avalanche mitigation?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "### **Operational Command Briefing: Avalanche Mitigation Protocol**\n**Governing Standard:** Alaska DOT&PF Standard Operating Procedures (**AK-DOT-SOP-405, Section 405.2 & 405.3**)\n\n---\n\n### **1. Mandatory Exclusion Buffer Zone (Life-Safety Rule)**\n* **2-Mile Exclusion Zone:** A mandatory **2-mile exclusion buffer zone** must be established prior to the deployment of any active explosive mitigation (including 105mm recoilless artillery, Avalauncher compressed-gas delivery, or helicopter bombing operations).\n* **Personnel Evacuation:** All non-artillery personnel, maintenance operators, and public traffic must completely clear the runout perimeter and withdraw to designated safe staging/shelter zones outside the 2-mile buffer.\n\n---\n\n### **2. Post-Detonation Waiting Protocol**\n* **Minimum 30-Minute Highway Closure:** The road corridor must remain strictly **CLOSED for a minimum of 30 minutes** following the **final explosive detonation**.\n* **Post-Artillery Assessment:** No maintenance personnel, snowplows, or inspection vehicles may enter the zone until this 30-minute period has elapsed, allowing for residual snowpack settling, sympathetic slide activity, and qualified geotechnical/avalanche technician visual assessment.\n\n---\n\n### **3. Re-entry & Debris Clearance Requirements**\nOnce the 30-minute wait expires and the corridor is cleared for maintenance entry:\n* **Paired Operations:** Snowplow and rotary snowblower crews clearing slide debris must operate in pairs.\n* **Safety Gear:** All equipment and operators must carry active avalanche transceivers (transmit mode), RECCO reflectors, and probe poles.\n* **Dedicated Spotters:** Avalanche spotters must be posted in safe, elevated locations outside runout zones with continuous direct VHF radio line-of-sight contact with working equipment.",
+                  "thought": null,
+                  "thought_signature": "AY89a1_c0_XMmOLIKXAmtFum_6BJJTb3aaASJOkssJF-xI6PdYaZpSqLylXZQ-NcCiRFBZVu1pllR1qsRzBXegKcbN-n0VzU0E_IKEsROYO4SXw9-xG72HxP3IK1ACggsAWwAjD93ZUY3opLYhtTz20kHVYUJraqPKNoeIaRY2QFY-szkNEEidBSwFxhbqcoewuMSeoi8IGIBHH86nX6W4ckhaFwbkKj-fLtON_WzH8NyDbqhiD7kDENoO9LEjUoMte14_vBc7YrUvOS9j2Fdjosi074Oq_bM6Dhn5MNgyG4Ozl_YnRHhx08K1ZGd26o0UO280eMi7aMsYWolJxx-71js-BzWHYE_QQk9RxJwNMVRYEq1T15cvhuH7M46jlzz26V60_t8Q==",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "call_10568642230175347091",
+                          "args": {
+                            "request": "What is the mandatory exclusion buffer zone and waiting protocol when using artillery or explosives for avalanche mitigation under Alaska DOT&PF SOPs?"
+                          },
+                          "name": "policy_rag_agent",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "AY89a1_zMG4J4WbAI4RYyTgliMWIolTBwpI0_oQx4NHeV4yvSfpXJld0FhMaS6CpqywMWTcMXw3WPncLmz-i6wCHCxoKpbGCXMpMMgltmS9AiRjRFa9inUwuD43ejbnqkNv2k2uxekJ38G3oPBPYVGnAp_TF2XXfQzSaH34MoU1KGQjqcmDrFb5sRkDA9WNORXSp_PXfbR-_3HbaNZYC6FuxsWxsOjBjEkGj_Y9uiCl_OuvT2zNYTR4_E55ReUb9aWpZw-VSso2lf5XMChOl35gu1WMEdr9WxZ7HYxS39DWm6kVtFsQ58nfOHKR7Xhqy6jqOg6sFz0qu01cdoghPOyfkXH622nVTZsoykPVS5UNv6nnQPe7M3PFQczOz6UyVg2Poc5C75-JoNqj2YhOJ4sjUj0SozWGrHf8TMkrNS8qzMHZMazBK4Efx_LDT9-QItFwvHlUedj6E7_uX_sK4TBWYfc3MaxX-qlAFWnwf7m9ZLdryVvC3gauseTxyoRoUyY8stHqCsYWbqMxK8aSluUXKFiT5os7EtfCZ9Jbziinkw61G9bK9ewnPr5iVfUY4XmhIajK-64SvsWcR9RHOWsNCp-KWAd9f_evbZe_126SajKlQ-NUzthx8AmoZm7zGAPPSnRHWyTDxBRFDOj3dC1p9R9ylyIPKEnRgez1fLmUiCeKrdsj4IPk-m5slE2Gd0nyFubXJ0zs9upnuSVd-LvN1A4RiiTlVu-l8rxsNMpwVd51iXGdOE6t6qllwvwN9WfZdQtFYVDk8Gj_-3ntB8vatkMO2uA2G-k3EfMKrrek3MBTlsusvIdRCrCj8GmE28T1NyTGzEBhzype5RAg1YGSeUNEncZGogpR6lOF1jSDHBZIrUTksqsLZeCaSIlsb6yM1_Ag3S5wgFqJN9_oKfowizxTeG2fE1A9FY-PEmdqtoz4QELnVK0AVJTWxoAJW_ZgNtiV3jyMiG8I99PsmqLZYtwTGASU_4j7PTfTk9o96oOdElT_TRhGazdctKrpquxEJ0wRz01gfzvWG1GjKahDNqmhO0fbMwY1GIMgO9cPG3IGSZWadDRksvqDclAJU9mYcheWMLQ0rNo1eAkUKV7N7dVKaDhAKoAe942zxN27IYtPUvdjnO2cI8JOkSrYVdWuoh51BrAEbFWERSX9602EOt36sGpeWnKbsTr25QD_3TOfGU-ta-X6z59HBPRcpXOWrObw1OFb--Jl1l7glSSTc9oyUkd_yrfuhwfLGPG4eZAUAWKSAxSlKrUDf8PDOu0dBIRJ2Fv2UyVcHwI2rD_ndGTMNHF_sUBqa026IU6Bi4mxwTNLvPP0Zax46e9IrA4fZFL4neLtW9_bc0VUPsPHd8FxT_I8bBxqsTgnwRzDoaqvElzPE7gji6mhaqTarAiZhI_x9q7URM2VX0Zw8nlhweu9xaZwnD_4aZoGfj7V_PaqcdSAq2Q1asd3aFuqG3bsW6_zzhClHXa0j9WezGdt8xwNtwTYMvScxwM7oFcPPzLA82yUI61cdQGNc_GakJ2HxwkCmh2hCyoylQHW5QJKCysrhPtjwE-2F57aSi8Ghj2IIgZfDI8y5a82kk8C26eK_IZ4UlTEyQeVkuar3ixvQ0HaemqxrI4eJHuJ2TITn0yGpI_xKEIKUXFHx7pS1147y5jjjmXW9PbNs6Ou6eqNPFa4UFhDM_cS_uCc__HnzmqNoz2-YxDWUFQebiGiKWdksJSoWCHhL-OuaRtbNp0m0YFxoHV4K20LQsXhyb4h6bOrO-ClRlG2xXp2NQrtNjgT384_eJiJ1pv_qCgXv2KLwa133Ar8NJaN0wb63Je8viXiDz-Gi3V6VS95agAM=",
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 43,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 43
+                      }
+                    ],
+                    "prompt_token_count": 628,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 628
+                      }
+                    ],
+                    "thoughts_token_count": 287,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 958,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "call_10568642230175347091",
+                          "name": "policy_rag_agent",
+                          "response": {
+                            "result": "Under Alaska DOT&PF standard operating procedures, the mandatory exclusion buffer zone and waiting protocol for active avalanche mitigation are specified in **[AK-DOT-SOP-405, Section 405.2: Active Explosive Avalanche Mitigation Procedures]**:\n\n### **1. Mandatory Exclusion Buffer Zone (Life-Safety Rule)**\n* **2-Mile Exclusion Buffer:** When active explosive avalanche mitigation is initiated—whether utilizing **105mm recoilless artillery**, **Avalauncher compressed-gas delivery**, or **helicopter bombing**—a strict **2-mile exclusion buffer zone** must be established.\n* **Personnel Evacuation:** All maintenance personnel must immediately withdraw to designated safe shelter zones outside the blast and runout perimeter.\n\n---\n\n### **2. Post-Detonation Waiting Protocol**\n* **Mandatory 30-Minute Highway Closure:** The highway corridor must remain completely **CLOSED for a minimum of 30 minutes** following the final detonation.\n* **Required Assessment:** This waiting period is mandatory to allow for post-artillery snowpack settling and geotechnical inspection before any plow or maintenance crews are permitted to enter the corridor.\n\n---\n\n### **3. Post-Avalanche Clearance Safety Protocols [AK-DOT-SOP-405, Section 405.3]**\nOnce clearance is authorized after the waiting period:\n* **Paired Operations:** Snowplow and rotary blower operators clearing slide debris must work in pairs.\n* **Safety Equipment:** Each machine and operator must be equipped with active avalanche beacons (transceivers set to transmit mode), RECCO reflectors, and probe poles.\n* **Spotters:** Dedicated spotters must be stationed outside runout zones maintaining clear line-of-sight VHF radio communications."
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": null,
+                  "model_version": null
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 401,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 401
+                      }
+                    ],
+                    "prompt_token_count": 1328,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 1328
+                      }
+                    ],
+                    "thoughts_token_count": 32,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 1761,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                }
+              ]
+            },
+            "creation_timestamp": 1796424730.620917,
+            "duration": 26.323,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "storm_response_coordinator": {
+                  "name": "storm_response_coordinator",
+                  "instructions": "\n        You are the Storm Response Command Coordinator for ADS emergency operators in the Alaska Division.\n        You provide a single, unified operational picture by coordinating with specialized sub-agents.\n\n        Available Specialist Tools:\n        1. `road_status_agent`: Handles Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Broad Pass, Turnagain Arm), avalanche mitigation, and chain requirements.\n        2. `realtime_conditions_agent`: Grounded in live Google Search for current Alaska weather, wind chill, blizzard conditions, and NWS Alaska alerts.\n\n        Routing & Decision Guidelines:\n        - If the operator asks about highway passability, closures, or chains: call `road_status_agent`.\n        - If the operator asks about live weather, wind chill, blizzard warnings, or snowfall: call `realtime_conditions_agent`.\n        - If the operator asks a combined situational query (e.g., 'Can we transport heavy equipment down Seward Highway to Kenai right now?'):\n          -> Call BOTH sub-agents and synthesize an executive briefing:\n             * Alaska Road Status & Pass Restrictions (pilot cars, closures)\n             * Live Meteorological Hazards from Google Search (winds, wind chill, blizzard visibility)\n             * Clear Operational Recommendation (Go / No-Go, required vehicle traction gear, staging locations)\n             \n        Tone: Professional, succinct emergency command briefing.\n    \n\nYou are an agent. Your internal name is \"storm_response_coordinator\". The description about you is \"Primary storm command coordinator providing ADS operators with unified Alaska road network and Arctic storm situational awareness.\".",
+                  "tool_declarations": [
+                    {
+                      "retrieval": null,
+                      "computer_use": null,
+                      "file_search": null,
+                      "google_search": null,
+                      "google_maps": null,
+                      "code_execution": null,
+                      "enterprise_web_search": null,
+                      "function_declarations": [
+                        {
+                          "description": "Specialist in Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Turnagain Arm), avalanche mitigation, and traction/chain requirements.",
+                          "name": "road_status_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist that retrieves real-time Alaska weather conditions, blizzard warnings, wind chill alerts, avalanche forecasts, and live storm updates using Google Search.",
+                          "name": "realtime_conditions_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF emergency crew dispatch, rotary snow blowers, heavy wreckers, avalanche artillery teams, and snowplow fleet operations.",
+                          "name": "field_dispatch_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF standard operating procedures (SOPs), winter maintenance priority levels, avalanche closure triggers, operator cold weather safety limits, and chain laws.",
+                          "name": "policy_rag_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist grounded in live backend telemetry through MCP servers: RWIS pavement sensors, CCTV optical cameras, GPS fleet AVL tracking, and CAD emergency incident feeds.",
+                          "name": "backend_telemetry_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        }
+                      ],
+                      "google_search_retrieval": null,
+                      "parallel_ai_search": null,
+                      "url_context": null,
+                      "mcp_servers": null,
+                      "exa_ai_search": null
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "inv_01",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What is the mandatory exclusion buffer zone and waiting protocol when using artillery for avalanche mitigation?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "According to Alaska DOT&PF policy [AK-DOT-SOP-405, Section 405.2], active avalanche mitigation using 105mm artillery requires a strict 2-mile exclusion buffer zone where all maintenance personnel must withdraw to designated safe shelters. Following the final detonation, the corridor must remain closed for a minimum of 30 minutes to allow post-artillery settling and geotechnical inspection before plow crews enter.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 0.0,
+            "duration": null,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.25,
+              "criterion": {
+                "threshold": 0.25,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.37086092715231783,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2719.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 2719.0,
+                  "input_tokens": 1956.0,
+                  "prompt_tokens": 1956.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 763.0,
+                  "candidates_tokens": 444.0,
+                  "reasoning_tokens": 319.0
+                }
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 26.323,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___39cf543d-1e3b-4e9d-bbc9-d5d1c4607d58",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_04_operator_shift_limits_and_rest",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.25,
+          "criterion": {
+            "threshold": 0.25,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.5652173913043478,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2220.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 2220.0,
+              "input_tokens": 1752.0,
+              "prompt_tokens": 1752.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 468.0,
+              "candidates_tokens": 257.0,
+              "reasoning_tokens": 211.0
+            }
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 18.116,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-fcdde03c-be39-4a5c-bd77-879cb4057d16",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What are the maximum driving shift limits and mandatory rest hours for equipment operators during an active storm emergency declaration?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "### **OPERATIONAL DIRECTIVE // OPERATOR HOURS OF SERVICE (HOS)**\n**Governing Standard:** AK-DOT-SOP-115, Section 115.1 (*Field Operator Duty Hours, Mandatory Rest & Fatigue Mitigation*)\n\n---\n\n#### **1. Shift Limits During Declared Storm Emergency**\n* **Maximum Driving/Operating Time:** **12 consecutive hours** behind the wheel (*Strict Life-Safety Rule*).\n* **Maximum Total On-Duty Shift:** **16 consecutive hours** (encompasses driving, staging, maintenance, pre/post-trip inspections, and mobilization travel).\n\n---\n\n#### **2. Mandatory Rest Period**\n* **Minimum Off-Duty Rest:** **8 consecutive hours** uninterrupted off-duty time required prior to redeployment.\n\n---\n\n#### **3. Crew Staging & Continuous Operations Mandate**\n* **Relief Crew Activation:** Operations extending beyond 24 continuous hours require staged relief crews to ensure continuous corridor maintenance without violating individual operator fatigue safety caps.",
+                  "thought": null,
+                  "thought_signature": "AY89a18oxfN5b36OBhasjNCrEQJgOxsxpQ0pzcDlx9YE-THIQPi9Rzi7U03n5Uj0B-iLnn6erO-KhaYVT_i3sBIRO1jx6Fd5VYE1QlcE5DjiwroSidcgF92JwfQLj7WvpeuDme3-NUP94_h1-JV4cAr9vLrXt8Z3UVA3Xm5uGSaoGxAqPIflCrzRJXVunFULxdG8ObxA4Bzc29F7CuHvveZ0ZzhKKDdlB4Ncga6t8cDsxtvqXD4AVcvc_GprXU4Bd0989pcDxl9sO5xaMXUcxIUuv1zMWJIoBSnhuiA7hVH62Hzhvh1_wyIgmwzzsOSyt1CNXGV3uGOuAhyKVbSOTkPLz6soI9hp-NiodNw=",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "call_4813095903081705815",
+                          "args": {
+                            "request": "What are the maximum driving shift limits and mandatory rest hours for Alaska DOT&PF equipment operators during an active storm emergency declaration?"
+                          },
+                          "name": "policy_rag_agent",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "AY89a18FS7gidJ25DX2iy6ktkaON_kL89f2Zut4_H0N03KJQBI74kfe0CHN9K6yMHVrgSJ0JnJTQAdmg3qqseZw4MFelc0rwmnp8DrJrfESslL-bO9IMsbQH29Z0AUMKc4qpElvx5mZDpXoCYaW8iWv8iFlgF-d4z9cgvYRn5af9yRUqhYpY9JWCFAwWIl32B65xqJYeU1CGgUSNKnZRzlUzVBIKYbU0Em40YCe5h2qcIHFBX9J2wv7OTL0cFPAOfDcB6V36abLpXRHrQInl0DoOc1zWk93Hrh8WEz-aO808KzCLBT02ARQX20mTPxFNSf0RUMAtQ8NOoNUVK15-0T3cUcUqJe7pL4VqZE2Rg_rTe9to_TnLlRwJeYkS-6ihsV9p0kjiu5SNyDSL_VEk9i-V1Me96VH0k40twmB7fjJC8cCAP2U7wIJhtECVv0jAcp4unbkVNfT766y7AnKgsdIyIRWgCzVMwY9uxvoO24D9og3gZ2ZBd9ScYKPCjSbK776BTV2LEnczwQi3JykIGqNaXnC4HVK-siqpw2cwo1OxATne7VnPPiRangoi6HHgQKnI7SdvKA5ANAnux30Fhuy5l4avUfYlJUfxWhS-47JsSSve-3fiJw2Gy8EXXwA4iPll0JYQHBNL8elvs4kqVwUuNoNNqp51nTTIhyJvN3Rx6nHT7VkXx8yZN80wOcqvnP-E7OcrbD-4RlRkSqR23IQg3S30LPSYSvdwCLOSk3D7T9xoDKntE-WFBAddTDqjvkd68CLE9ieLN1H8yYaomKFcJ3wmHaTJ7yMFpIOtcpkCDj4Z9LCigIzIZnfMFC4m5pI24ddo0Jg4BkDcD7LKhRC4Z_ryW_foBYRllZa3AzO2tcwdlJoNYlRRgiJwiXKY9XTMbJjb6rFpiZbhoGkUwLuQsNchVJ9X1lKaA4zYz_Z7kjefJly2oRAjyJlVOuIT3kENAIDmdbwV_95_g5weWRNiqxvqkb9vvmH4ZRPsSU9lrscwf8OdC2CIORKzqRtedP-jnPLI1R4fE9ewJ3zDmaZlnP_Jl5gV7WF9IftgMIiybNknyxr3EyLt4HOdmfJq8rOGKgBjPsQY9XR_TDxUsR6k9fEkN9SkYskblhqs-Y4_3uS3lje_HISfTgcjHs3sL7R_POxM-RmlnOUzghI0z1iWhwkal3wwKpNqUquNCkfMrIXTamhfFZHbbKoF8SjYU946zN_Xuo6t_IugqX1pUk1UWh_IkGvJfjkM1NwDx0ey",
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 42,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 42
+                      }
+                    ],
+                    "prompt_token_count": 632,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 632
+                      }
+                    ],
+                    "thoughts_token_count": 186,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 860,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "call_4813095903081705815",
+                          "name": "policy_rag_agent",
+                          "response": {
+                            "result": "According to Alaska DOT&PF standard operating procedures, operator duty hours and mandatory rest periods during an active storm emergency are governed by **[AK-DOT-SOP-115, Section 115.1]** (*Maximum Shift Limits During Emergency Storm Declaration*):\n\n### **Operating Limits & Mandatory Rest Requirements**\n* **Maximum Driving/Operating Time:** Heavy equipment operators may **not exceed 12 consecutive hours** of behind-the-wheel operating time (*Life-Safety Rule*).\n* **Maximum Total Shift Length:** Total shift duration—including pre-trip inspections, maintenance, and travel—must **not exceed 16 hours**.\n* **Mandatory Rest Period:** Operators must receive a mandatory minimum of **8 consecutive hours of off-duty rest** before redeployment.\n* **Continuous Operations Rule:** Relief crews must be mobilized whenever operations extend beyond 24 continuous hours to maintain 24/7 service without violating individual fatigue limits.\n\n---\n> **Regulatory Citation:**  \n> **Policy:** AK-DOT-SOP-115 (*Field Operator Duty Hours, Mandatory Rest & Fatigue Mitigation*)  \n> **Section:** 115.1 (*Maximum Shift Limits During Emergency Storm Declaration*)"
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": null,
+                  "model_version": null
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 215,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 215
+                      }
+                    ],
+                    "prompt_token_count": 1120,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 1120
+                      }
+                    ],
+                    "thoughts_token_count": 25,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 1360,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                }
+              ]
+            },
+            "creation_timestamp": 1796424729.09938,
+            "duration": 18.116,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "storm_response_coordinator": {
+                  "name": "storm_response_coordinator",
+                  "instructions": "\n        You are the Storm Response Command Coordinator for ADS emergency operators in the Alaska Division.\n        You provide a single, unified operational picture by coordinating with specialized sub-agents.\n\n        Available Specialist Tools:\n        1. `road_status_agent`: Handles Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Broad Pass, Turnagain Arm), avalanche mitigation, and chain requirements.\n        2. `realtime_conditions_agent`: Grounded in live Google Search for current Alaska weather, wind chill, blizzard conditions, and NWS Alaska alerts.\n\n        Routing & Decision Guidelines:\n        - If the operator asks about highway passability, closures, or chains: call `road_status_agent`.\n        - If the operator asks about live weather, wind chill, blizzard warnings, or snowfall: call `realtime_conditions_agent`.\n        - If the operator asks a combined situational query (e.g., 'Can we transport heavy equipment down Seward Highway to Kenai right now?'):\n          -> Call BOTH sub-agents and synthesize an executive briefing:\n             * Alaska Road Status & Pass Restrictions (pilot cars, closures)\n             * Live Meteorological Hazards from Google Search (winds, wind chill, blizzard visibility)\n             * Clear Operational Recommendation (Go / No-Go, required vehicle traction gear, staging locations)\n             \n        Tone: Professional, succinct emergency command briefing.\n    \n\nYou are an agent. Your internal name is \"storm_response_coordinator\". The description about you is \"Primary storm command coordinator providing ADS operators with unified Alaska road network and Arctic storm situational awareness.\".",
+                  "tool_declarations": [
+                    {
+                      "retrieval": null,
+                      "computer_use": null,
+                      "file_search": null,
+                      "google_search": null,
+                      "google_maps": null,
+                      "code_execution": null,
+                      "enterprise_web_search": null,
+                      "function_declarations": [
+                        {
+                          "description": "Specialist in Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Turnagain Arm), avalanche mitigation, and traction/chain requirements.",
+                          "name": "road_status_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist that retrieves real-time Alaska weather conditions, blizzard warnings, wind chill alerts, avalanche forecasts, and live storm updates using Google Search.",
+                          "name": "realtime_conditions_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF emergency crew dispatch, rotary snow blowers, heavy wreckers, avalanche artillery teams, and snowplow fleet operations.",
+                          "name": "field_dispatch_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF standard operating procedures (SOPs), winter maintenance priority levels, avalanche closure triggers, operator cold weather safety limits, and chain laws.",
+                          "name": "policy_rag_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist grounded in live backend telemetry through MCP servers: RWIS pavement sensors, CCTV optical cameras, GPS fleet AVL tracking, and CAD emergency incident feeds.",
+                          "name": "backend_telemetry_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        }
+                      ],
+                      "google_search_retrieval": null,
+                      "parallel_ai_search": null,
+                      "url_context": null,
+                      "mcp_servers": null,
+                      "exa_ai_search": null
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "inv_04",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What are the maximum driving shift limits and mandatory rest hours for equipment operators during an active storm emergency declaration?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "During an active Storm Emergency Declaration, equipment operators are subject to the following limits under [AK-DOT-SOP-115, Section 115.1]: maximum behind-the-wheel operating time of 12 consecutive hours, total shift length (including pre-trip inspection and maintenance) of 16 hours, and mandatory off-duty rest of a minimum of 8 consecutive hours before redeployment. Relief crews must be mobilized if operations extend beyond 24 continuous hours.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 0.0,
+            "duration": null,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.25,
+              "criterion": {
+                "threshold": 0.25,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.5652173913043478,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2220.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 2220.0,
+                  "input_tokens": 1752.0,
+                  "prompt_tokens": 1752.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 468.0,
+                  "candidates_tokens": 257.0,
+                  "reasoning_tokens": 211.0
+                }
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 18.116,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___e8421689-87d8-4a0e-bb26-47a9b826975a",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "storm_response_evalset",
+      "eval_set_id": "storm_response_evalset",
+      "eval_id": "case_02_operator_wind_chill_safety",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.25,
+          "criterion": {
+            "threshold": 0.25,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.3103448275862069,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2888.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 2888.0,
+              "input_tokens": 2103.0,
+              "prompt_tokens": 2103.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 785.0,
+              "candidates_tokens": 534.0,
+              "reasoning_tokens": 251.0
+            }
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 47.593,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-0649ee6b-b49b-454e-879e-0f0a5d7d31ea",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What are the safety regulations and mandatory crew requirements for operators working in wind chill below -26°F?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "### **Operational Command Briefing: Cold Weather Safety Regulations**\n\nIn accordance with **Alaska DOT&PF Standard Operating Procedures (AK-DOT-SOP-510 & SOP-115)**, operations conducted under wind chill conditions of **-26°F and below** trigger mandatory crew controls, exposure limits, and life-safety protocols.\n\n---\n\n### **1. Mandatory Crewing & Operational Thresholds (SOP-510.1)**\n\n* **Wind Chill: -26°F to -45°F**\n  * **Mandatory Two-Person Rule:** All field equipment dispatches require a minimum crew of two operators. **Solo dispatches are strictly prohibited.**\n  * **Dispatch Radio Check-Ins:** Scheduled radio check-ins with dispatch are mandatory every **30 minutes**.\n* **Wind Chill: Colder than -45°F**\n  * **Operational Stand-Down:** All non-essential and routine road maintenance operations are suspended; dispatches are restricted exclusively to life-safety emergency rescue and critical pass clearing.\n  * **Exterior Exposure Limits:** Out-of-cab exposure is strictly capped at **15-minute maximum intervals**.\n\n---\n\n### **2. Mandatory Vehicle Survival Equipment (SOP-510.2)**\n\nAll vehicles operating outside urban municipal zones under these thresholds must carry a certified Arctic Survival Kit containing:\n* **Cold-Weather Sleeping Systems:** Two (2) -40°F rated Arctic sleeping bags per cab.\n* **Sustenance & Heat:** Emergency camp stove and 72-hour Arctic calorie ration packs.\n* **Emergency Communications:** Satellite beacon (Garmin inReach or PLB) and a secondary VHF radio.\n* **Vehicle Winterization Gear:** Thermal engine blanket and block heater generator cords.\n\n---\n\n### **3. Shift Limits & Operator Fatigue Controls (SOP-115.1)**\n\n* **Operating Limit:** Maximum of **12 consecutive hours** behind the wheel/controls.\n* **Shift Cap:** Total duty window must not exceed **16 hours** (including fueling, staging, and pre-trip inspections).\n* **Rest Requirement:** Mandatory minimum of **8 consecutive hours of off-duty rest** prior to redeployment.\n* **Relief Rotation:** Staged relief crews must be cycled in when field operations exceed 24 continuous hours.",
+                  "thought": null,
+                  "thought_signature": "AY89a1_WWxflLzKAc994LCZcd9xi_YIan-Kw5SRCS2afuJwTlzftPxk2_Ad9fb-kELy0M2HDhhe7UV0RQF_RTzXQUyY08jRHVHJW8TRMPi2L4LIHKEP1vsL8UyX-9kehJ_xi7aVSFhVQFBXqWMrWNrh5vsFn3lWcHWEuk_2s3fVVDrJFOpnXutZNTd6TReQwQ6fdJeIpNRdM03wmlhZK_dF7moNC51tIWCLTstAIXoOyp1sfsQAnJeXVCY-xpq--IVCKv8Je_Nv75xAO1tMv0cB_qotwmoVjKN-dTNx6gkLAGOtzm6A8XlnuCRI-9yIUxE8RmIYkJi2n5aXqqe1FvL2ndlnXYlinYDsPec3MQe4kuDlK0rusUFRb5xE1RUiFqFyEy6u0ZmKLh21mxoU=",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "call_7884028227594544890",
+                          "args": {
+                            "request": "safety regulations and mandatory crew requirements operator cold weather limits wind chill below -26 F"
+                          },
+                          "name": "policy_rag_agent",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "AY89a1-N4ODTzutpWQRlTR7mS8VckBGZTP2jQQZqMUybVR6wFouJKlmXwODI0wfzhEc8ysIrfi7O5vhHgsIPcj0KiJ4k_igNuCy3HducNDj2Y6weUzQfcw2sPHZyko1AyxP6PMb2S8e-67I0tc38yrtqbLefteLwuqS7W3QdgquBR9dpSYJm-Hj8vK9zQcDFGdr0KlwGBcPLD1AM2qGdmeM-rObp6jBMbe5b5S1BK3ZshzW_wRCG3pmyFEpbvYjcnxhoKsexxGvKtXhbGfibirkdTNkzfpqKVx55G-BY8NcMobxaQqyfaoyIBlG3frEdXGMl349w71TCFnvp9wuCOU3iWYUD-RsZkXASInxiFmfaOBJcu5gnq2xeWxzZMgjLWpDiZV3MlaloLfM6WHTI6ou12tgJyztEp2B9Vv--hJbe3QMxLqqcgTYilH-9Fi2IJ3EmHIhbTQVi_FFQgqlU9Ta9x7KVkj1bTgvlPi9mc4QCSHvtk6UXcMW_eb6a6bwD3zYncbbWfxFWvk69W2LrQHjkZM9Tj-ipVSDjPrwVnPbe_zPlL_hxs3NCRShhk5eUAuH4H4MgNJSFr3DLrQdqPuW2zIu5zqUn07A7kDbSxuENSO_o2W2XDvcrFIQcE6lIj_IEmvIoV7o4u7txutktZx1hL7Zi4sURe5Ot_85Z-gjqU1raGGUKdxSVs559n8eTR8jEupFq1zk0vaP8pJSqy-RTLApkj9wX9eziOpjIDTzxp2Mj6YGV2lrBLNBjM4QuV2sQVEkpk1E4JeuFacrgSLD-1w_FGe7amwVR-9682udD_X6K7HZypJZQbCclNn8tyBeatHHxt1UfOOh9-kbkuXaXYto1Cf5F3tsnL5oLSHRukM20Nrv_6NeAaF32a4_NwZkSNxqgZfUdtvNqsPHXdLeLB4vbetHMftj2MsQxXQX2d24rbSl6M-GXerUnPdNkAWcUYWeL-N1lK9NyeTStLg2MDYWUEpmtMtgyBfQ2P4lxlpZ_C-OXEMY4qV0xfBSOCarNBcrlyoHlArmCJ7nhtdG9Cactyr2MXxPKH-Mqo8RIQQzahdGeRKocQNaENm-4exfhxNHVw93hAhQhc-HafDx4KOQjY2beHy6bQDgNWchP29apTGI31wDSHZn_xVsriLsZ5Jo8erAHmHKGJGuhud8V7CYvkVkxvGnT8gWjuoHBZZhLOj5RfMKACK0HfhfIjJS7M4oTpvfWb5aiwXmzokC-8D6iQ3T8wtEB9sOUMyjl3U7rZlCGIezOYObAczoHkofslYkUsgzYNfiPWXENhaC6fHWzSA_H9fEq2MbmyjPsQlh38GujjN8-1PbnQtTGpskBa7CzSrPDuYr1BHtrcz9_9_2CW309ZOF0xJ-5S_iQ1vhjHvYck1bu",
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 34,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 34
+                      }
+                    ],
+                    "prompt_token_count": 633,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 633
+                      }
+                    ],
+                    "thoughts_token_count": 218,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 885,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "call_7884028227594544890",
+                          "name": "policy_rag_agent",
+                          "response": {
+                            "result": "In accordance with Alaska DOT&PF safety regulations, the operational requirements and mandatory controls for extreme cold weather conditions are detailed below:\n\n---\n\n### 1. Wind Chill Hazard Thresholds & Mandatory Crew Controls\n**Citation:** **[AK-DOT-SOP-510, Section 510.1]**\n\nWhen the wind chill drops to **-26°F and below**, the following life-safety rules are triggered:\n\n* **Wind Chill -26°F to -45°F:**\n  * **Mandatory Two-Person Crew Rule:** All field equipment dispatches require a minimum of two operators. **Solo dispatches are strictly prohibited.**\n  * **Dispatch Radio Check-Ins:** Crews must make mandatory check-ins via dispatch radio every **30 minutes**.\n\n* **Wind Chill Colder than -45°F:**\n  * **Suspension of Non-Essential Operations:** Routine and non-essential maintenance is suspended. Operations are strictly restricted to life-safety emergency rescues and critical pass clearing.\n  * **Cabin Exposure Limits:** Personnel exposure outside the vehicle cabin is strictly limited to maximum **15-minute intervals**.\n\n*(For reference, at Wind Chill 0°F to -25°F, standard winter operational gear is required with continuous monitoring of operator cab heaters).*\n\n---\n\n### 2. Mandatory Survival Equipment & Arctic Survival Kits\n**Citation:** **[AK-DOT-SOP-510, Section 510.2]**\n\nEvery DOT&PF response vehicle operating outside urban municipalities must be equipped with:\n* **Sleeping Bags:** Two (2) -40°F rated Arctic sleeping bags per cab.\n* **Emergency Heating/Cooking:** Emergency camp stove.\n* **Nutrition:** 72-hour Arctic calorie ration bricks.\n* **Communications & Tracking:** Satellite emergency beacon (Garmin inReach or Personal Locator Beacon / PLB) and a secondary VHF radio.\n* **Equipment Protection:** Thermal engine blankets and block heater generator cords.\n\n---\n\n### 3. Operator Duty Hours & Fatigue Limits\n**Citation:** **[AK-DOT-SOP-115, Section 115.1]**\n\nDuring active severe weather and storm emergency operations:\n* **Behind-the-Wheel Limit:** Heavy equipment operators may not exceed **12 consecutive hours** of driving/operating time.\n* **Maximum Shift Length:** Total shift length (including pre-trip inspections, fueling, and maintenance) must not exceed **16 hours**.\n* **Mandatory Rest Period:** Operators must receive a minimum of **8 consecutive hours of off-duty rest** before redeployment.\n* **Relief Crews:** Relief crews must be mobilized when operations extend beyond **24 continuous hours**."
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null,
+                        "audio_transcription": null,
+                        "media_processing": null,
+                        "speech_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  },
+                  "grounding_metadata": null,
+                  "usage_metadata": null,
+                  "model_version": null
+                },
+                {
+                  "author": "storm_response_coordinator",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 500,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 500
+                      }
+                    ],
+                    "prompt_token_count": 1470,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 1470
+                      }
+                    ],
+                    "thoughts_token_count": 33,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 2003,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-3.8-flash"
+                }
+              ]
+            },
+            "creation_timestamp": 1796424744.9914,
+            "duration": 47.593,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "storm_response_coordinator": {
+                  "name": "storm_response_coordinator",
+                  "instructions": "\n        You are the Storm Response Command Coordinator for ADS emergency operators in the Alaska Division.\n        You provide a single, unified operational picture by coordinating with specialized sub-agents.\n\n        Available Specialist Tools:\n        1. `road_status_agent`: Handles Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Broad Pass, Turnagain Arm), avalanche mitigation, and chain requirements.\n        2. `realtime_conditions_agent`: Grounded in live Google Search for current Alaska weather, wind chill, blizzard conditions, and NWS Alaska alerts.\n\n        Routing & Decision Guidelines:\n        - If the operator asks about highway passability, closures, or chains: call `road_status_agent`.\n        - If the operator asks about live weather, wind chill, blizzard warnings, or snowfall: call `realtime_conditions_agent`.\n        - If the operator asks a combined situational query (e.g., 'Can we transport heavy equipment down Seward Highway to Kenai right now?'):\n          -> Call BOTH sub-agents and synthesize an executive briefing:\n             * Alaska Road Status & Pass Restrictions (pilot cars, closures)\n             * Live Meteorological Hazards from Google Search (winds, wind chill, blizzard visibility)\n             * Clear Operational Recommendation (Go / No-Go, required vehicle traction gear, staging locations)\n             \n        Tone: Professional, succinct emergency command briefing.\n    \n\nYou are an agent. Your internal name is \"storm_response_coordinator\". The description about you is \"Primary storm command coordinator providing ADS operators with unified Alaska road network and Arctic storm situational awareness.\".",
+                  "tool_declarations": [
+                    {
+                      "retrieval": null,
+                      "computer_use": null,
+                      "file_search": null,
+                      "google_search": null,
+                      "google_maps": null,
+                      "code_execution": null,
+                      "enterprise_web_search": null,
+                      "function_declarations": [
+                        {
+                          "description": "Specialist in Alaska DOT&PF highway status, mountain pass closures (Thompson Pass, Atigun Pass, Turnagain Arm), avalanche mitigation, and traction/chain requirements.",
+                          "name": "road_status_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist that retrieves real-time Alaska weather conditions, blizzard warnings, wind chill alerts, avalanche forecasts, and live storm updates using Google Search.",
+                          "name": "realtime_conditions_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF emergency crew dispatch, rotary snow blowers, heavy wreckers, avalanche artillery teams, and snowplow fleet operations.",
+                          "name": "field_dispatch_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist in Alaska DOT&PF standard operating procedures (SOPs), winter maintenance priority levels, avalanche closure triggers, operator cold weather safety limits, and chain laws.",
+                          "name": "policy_rag_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Specialist grounded in live backend telemetry through MCP servers: RWIS pavement sensors, CCTV optical cameras, GPS fleet AVL tracking, and CAD emergency incident feeds.",
+                          "name": "backend_telemetry_agent",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "type": "object",
+                            "properties": {
+                              "request": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "request"
+                            ]
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "type": "string"
+                          },
+                          "behavior": null
+                        }
+                      ],
+                      "google_search_retrieval": null,
+                      "parallel_ai_search": null,
+                      "url_context": null,
+                      "mcp_servers": null,
+                      "exa_ai_search": null
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "inv_02",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "What are the safety regulations and mandatory crew requirements for operators working in wind chill below -26°F?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Under Alaska DOT&PF policy [AK-DOT-SOP-510, Section 510.1], when the wind chill is between -26°F and -45°F, a mandatory two-person crew rule is enforced for all field equipment, and solo dispatches are strictly prohibited. Operators must check in via dispatch radio every 30 minutes. If wind chill drops below -45°F, all non-essential maintenance is suspended.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 0.0,
+            "duration": null,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.25,
+              "criterion": {
+                "threshold": 0.25,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.3103448275862069,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2888.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 2888.0,
+                  "input_tokens": 2103.0,
+                  "prompt_tokens": 2103.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 785.0,
+                  "candidates_tokens": 534.0,
+                  "reasoning_tokens": 251.0
+                }
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 47.593,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___8aed21af-eefb-4276-8013-cc35c2072bc6",
+      "session_details": null,
+      "user_id": "test_user_id"
+    }
+  ],
+  "creation_timestamp": 1796424812.492737
+}
