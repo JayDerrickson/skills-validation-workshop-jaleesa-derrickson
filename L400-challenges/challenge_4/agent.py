@@ -3,7 +3,7 @@ from .policies import POLICIES_AND_FAQS
 
 root_agent = Agent(
     name="customer_service_agent",
-    model="gemini-3.8-flash",
+    model="gemini-2.5-flash",
     description="A friendly customer service agent that answers questions about company policies and FAQs.",
     instruction=f"""
 You are a friendly, polite, and professional Customer Service Representative.

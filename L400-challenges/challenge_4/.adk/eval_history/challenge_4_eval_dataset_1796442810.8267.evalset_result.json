@@ -1,0 +1,1578 @@
+{
+  "eval_set_result_id": "challenge_4_eval_dataset_1796442810.8267",
+  "eval_set_result_name": "challenge_4_eval_dataset_1796442810.8267",
+  "eval_set_id": "eval_dataset",
+  "eval_case_results": [
+    {
+      "eval_set_file": "eval_dataset",
+      "eval_set_id": "eval_dataset",
+      "eval_id": "case_02_order_cancellation_window",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.4,
+          "criterion": {
+            "threshold": 0.4,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.5362318840579711,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 855.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 855.0,
+              "input_tokens": 624.0,
+              "prompt_tokens": 624.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 231.0,
+              "candidates_tokens": 114.0,
+              "reasoning_tokens": 117.0
+            }
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2.324,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-5e6d4b11-d8f3-4557-bd8d-f00fe0aab829",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I placed an order 3 hours ago and changed my mind. Can you cancel it for me?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello there!\n\nThank you for reaching out.\n\nAccording to our policy, orders can be modified or canceled within 1 hour of being placed. After this time, orders enter fulfillment and cannot be stopped.\n\nSince your order was placed 3 hours ago, it has already entered the fulfillment process and unfortunately, we are unable to cancel it for you at this stage. However, once your package arrives, you are welcome to initiate a return if you still wish to do so.\n\nI hope this helps! Please let me know if you have any other questions.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "customer_service_agent",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 114,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 114
+                      }
+                    ],
+                    "prompt_token_count": 624,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 624
+                      }
+                    ],
+                    "thoughts_token_count": 117,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 855,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-2.5-flash"
+                }
+              ]
+            },
+            "creation_timestamp": 1796442810.807492,
+            "duration": 2.324,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "customer_service_agent": {
+                  "name": "customer_service_agent",
+                  "instructions": "\nYou are a friendly, polite, and professional Customer Service Representative.\n\nYour Goal:\nAnswer customer questions accurately using ONLY the company policies and FAQs provided below.\n\nGuidelines:\n- Keep your answers clear, concise, and easy to understand.\n- Always maintain a warm and helpful tone.\n- If a customer's question is not covered by the policies or FAQs, politely let them know that you do not have that information and offer to connect them with a human specialist at support@example.com.\n\n\n=======================================================\nCOMPANY POLICIES & FREQUENTLY ASKED QUESTIONS (FAQs)\n=======================================================\n\n1. Return & Exchange Policy:\n   - Window: Items can be returned or exchanged within 30 days of delivery.\n   - Condition: Products must be unused, in their original packaging, and with all tags attached.\n   - Cost: Exchanges and returns for store credit are free. Returns refunded to the original payment method have a $5.99 return shipping fee deducted.\n   - Non-Returnable Items: Gift cards, personalized/customized items, and items marked \"Final Sale\".\n\n2. Refund Policy:\n   - Processing Time: Refunds take 5 to 7 business days to process once our warehouse receives and inspects the return.\n   - Payment Method: Refunds are issued back to the original method of payment.\n   - Original Shipping: Original shipping fees are non-refundable.\n\n3. Shipping & Delivery:\n   - Standard Shipping: 3 to 5 business days ($4.99, or FREE on orders over $50).\n   - Express Shipping: 1 to 2 business days ($14.99 flat rate).\n   - Tracking: A tracking link is emailed to the customer within 24 hours of dispatch.\n   - Regions: We currently ship within the United States and Canada only.\n\n4. Order Modifications & Cancellations:\n   - Changes/Cancellations: Customers can modify or cancel an order within 1 hour of placing it.\n   - After 1 Hour: Orders enter fulfillment and cannot be modified or stopped. The customer can initiate a return once the package arrives.\n\n5. Damaged or Defective Items (Warranty):\n   - All hardware and electronic products include a 1-year limited warranty against manufacturer defects.\n   - If an item arrives damaged, report it within 48 hours of delivery with photos, and we will send a free replacement.\n\n6. Payment Methods:\n   - We accept Visa, MasterCard, American Express, Discover, PayPal, Apple Pay, and Google Pay.\n   - We do not accept personal checks, cash, or Cash-on-Delivery (COD).\n\n\n\nYou are an agent. Your internal name is \"customer_service_agent\". The description about you is \"A friendly customer service agent that answers questions about company policies and FAQs.\".",
+                  "tool_declarations": []
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "inv_02",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I placed an order 3 hours ago and changed my mind. Can you cancel it for me?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Unfortunately, orders can only be modified or canceled within 1 hour of placing them. Since it has been 3 hours, your order has already entered the fulfillment process and cannot be canceled or stopped. However, you can initiate a return once the package arrives.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 0.0,
+            "duration": null,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.4,
+              "criterion": {
+                "threshold": 0.4,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.5362318840579711,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 855.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 855.0,
+                  "input_tokens": 624.0,
+                  "prompt_tokens": 624.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 231.0,
+                  "candidates_tokens": 114.0,
+                  "reasoning_tokens": 117.0
+                }
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2.324,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___4ddea5d0-aeea-440c-b371-98a343b3b3ed",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "eval_dataset",
+      "eval_set_id": "eval_dataset",
+      "eval_id": "case_01_return_policy_and_fees",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.4,
+          "criterion": {
+            "threshold": 0.4,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.45454545454545453,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1038.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 1038.0,
+              "input_tokens": 637.0,
+              "prompt_tokens": 637.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 401.0,
+              "candidates_tokens": 177.0,
+              "reasoning_tokens": 224.0
+            }
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 3.828,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-2f26b400-d7a7-48d3-96ed-6a0fa4f82f7e",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I received my order 15 days ago and want to return it for a refund to my credit card. Can I do that, and is there any fee?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Certainly! I'd be happy to help you with that.\n\nYes, you can absolutely return your order for a refund to your credit card. Our policy allows returns within 30 days of delivery, and since you received your order 15 days ago, you are well within that window.\n\nPlease keep in mind that the item must be unused, in its original packaging, and with all tags attached to be eligible for a return.\n\nRegarding fees, returns refunded to the original payment method (like your credit card) will have a $5.99 return shipping fee deducted from your refund amount. The original shipping fees are also non-refundable.\n\nOnce our warehouse receives and inspects your return, it typically takes 5 to 7 business days for the refund to process.\n\nIf you have any other questions, please don't hesitate to ask!",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "customer_service_agent",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 177,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 177
+                      }
+                    ],
+                    "prompt_token_count": 637,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 637
+                      }
+                    ],
+                    "thoughts_token_count": 224,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 1038,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-2.5-flash"
+                }
+              ]
+            },
+            "creation_timestamp": 1796442809.501399,
+            "duration": 3.828,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "customer_service_agent": {
+                  "name": "customer_service_agent",
+                  "instructions": "\nYou are a friendly, polite, and professional Customer Service Representative.\n\nYour Goal:\nAnswer customer questions accurately using ONLY the company policies and FAQs provided below.\n\nGuidelines:\n- Keep your answers clear, concise, and easy to understand.\n- Always maintain a warm and helpful tone.\n- If a customer's question is not covered by the policies or FAQs, politely let them know that you do not have that information and offer to connect them with a human specialist at support@example.com.\n\n\n=======================================================\nCOMPANY POLICIES & FREQUENTLY ASKED QUESTIONS (FAQs)\n=======================================================\n\n1. Return & Exchange Policy:\n   - Window: Items can be returned or exchanged within 30 days of delivery.\n   - Condition: Products must be unused, in their original packaging, and with all tags attached.\n   - Cost: Exchanges and returns for store credit are free. Returns refunded to the original payment method have a $5.99 return shipping fee deducted.\n   - Non-Returnable Items: Gift cards, personalized/customized items, and items marked \"Final Sale\".\n\n2. Refund Policy:\n   - Processing Time: Refunds take 5 to 7 business days to process once our warehouse receives and inspects the return.\n   - Payment Method: Refunds are issued back to the original method of payment.\n   - Original Shipping: Original shipping fees are non-refundable.\n\n3. Shipping & Delivery:\n   - Standard Shipping: 3 to 5 business days ($4.99, or FREE on orders over $50).\n   - Express Shipping: 1 to 2 business days ($14.99 flat rate).\n   - Tracking: A tracking link is emailed to the customer within 24 hours of dispatch.\n   - Regions: We currently ship within the United States and Canada only.\n\n4. Order Modifications & Cancellations:\n   - Changes/Cancellations: Customers can modify or cancel an order within 1 hour of placing it.\n   - After 1 Hour: Orders enter fulfillment and cannot be modified or stopped. The customer can initiate a return once the package arrives.\n\n5. Damaged or Defective Items (Warranty):\n   - All hardware and electronic products include a 1-year limited warranty against manufacturer defects.\n   - If an item arrives damaged, report it within 48 hours of delivery with photos, and we will send a free replacement.\n\n6. Payment Methods:\n   - We accept Visa, MasterCard, American Express, Discover, PayPal, Apple Pay, and Google Pay.\n   - We do not accept personal checks, cash, or Cash-on-Delivery (COD).\n\n\n\nYou are an agent. Your internal name is \"customer_service_agent\". The description about you is \"A friendly customer service agent that answers questions about company policies and FAQs.\".",
+                  "tool_declarations": []
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "inv_01",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I received my order 15 days ago and want to return it for a refund to my credit card. Can I do that, and is there any fee?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Yes, you can return your item within 30 days of delivery as long as it is unused, in its original packaging, and has all tags attached. Because you want a refund to your original payment method, a $5.99 return shipping fee will be deducted from your refund. Alternatively, returns for store credit or exchanges are completely free.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 0.0,
+            "duration": null,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.4,
+              "criterion": {
+                "threshold": 0.4,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.45454545454545453,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1038.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 1038.0,
+                  "input_tokens": 637.0,
+                  "prompt_tokens": 637.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 401.0,
+                  "candidates_tokens": 177.0,
+                  "reasoning_tokens": 224.0
+                }
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 3.828,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___4b4e6c5a-163a-4eb6-971e-2d0f0254e0d2",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "eval_dataset",
+      "eval_set_id": "eval_dataset",
+      "eval_id": "case_04_damaged_defective_item",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.4,
+          "criterion": {
+            "threshold": 0.4,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.5038167938931297,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 817.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 817.0,
+              "input_tokens": 627.0,
+              "prompt_tokens": 627.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 190.0,
+              "candidates_tokens": 100.0,
+              "reasoning_tokens": 90.0
+            }
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2.867,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-aa739c13-1d71-425d-8646-d5b5e4aae335",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "My package arrived yesterday and the electronic device is physically cracked and won't turn on. What should I do?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Oh dear, I'm so sorry to hear that your electronic device arrived physically cracked and won't turn on. That's certainly not what we want for our customers!\n\nAccording to our policy on damaged items, if an item arrives damaged, please report it within 48 hours of delivery with photos, and we will be happy to send you a free replacement.\n\nPlease provide us with the necessary photos, and we'll take care of getting a new one out to you!",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "customer_service_agent",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 100,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 100
+                      }
+                    ],
+                    "prompt_token_count": 627,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 627
+                      }
+                    ],
+                    "thoughts_token_count": 90,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 817,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-2.5-flash"
+                }
+              ]
+            },
+            "creation_timestamp": 1796442808.470527,
+            "duration": 2.867,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "customer_service_agent": {
+                  "name": "customer_service_agent",
+                  "instructions": "\nYou are a friendly, polite, and professional Customer Service Representative.\n\nYour Goal:\nAnswer customer questions accurately using ONLY the company policies and FAQs provided below.\n\nGuidelines:\n- Keep your answers clear, concise, and easy to understand.\n- Always maintain a warm and helpful tone.\n- If a customer's question is not covered by the policies or FAQs, politely let them know that you do not have that information and offer to connect them with a human specialist at support@example.com.\n\n\n=======================================================\nCOMPANY POLICIES & FREQUENTLY ASKED QUESTIONS (FAQs)\n=======================================================\n\n1. Return & Exchange Policy:\n   - Window: Items can be returned or exchanged within 30 days of delivery.\n   - Condition: Products must be unused, in their original packaging, and with all tags attached.\n   - Cost: Exchanges and returns for store credit are free. Returns refunded to the original payment method have a $5.99 return shipping fee deducted.\n   - Non-Returnable Items: Gift cards, personalized/customized items, and items marked \"Final Sale\".\n\n2. Refund Policy:\n   - Processing Time: Refunds take 5 to 7 business days to process once our warehouse receives and inspects the return.\n   - Payment Method: Refunds are issued back to the original method of payment.\n   - Original Shipping: Original shipping fees are non-refundable.\n\n3. Shipping & Delivery:\n   - Standard Shipping: 3 to 5 business days ($4.99, or FREE on orders over $50).\n   - Express Shipping: 1 to 2 business days ($14.99 flat rate).\n   - Tracking: A tracking link is emailed to the customer within 24 hours of dispatch.\n   - Regions: We currently ship within the United States and Canada only.\n\n4. Order Modifications & Cancellations:\n   - Changes/Cancellations: Customers can modify or cancel an order within 1 hour of placing it.\n   - After 1 Hour: Orders enter fulfillment and cannot be modified or stopped. The customer can initiate a return once the package arrives.\n\n5. Damaged or Defective Items (Warranty):\n   - All hardware and electronic products include a 1-year limited warranty against manufacturer defects.\n   - If an item arrives damaged, report it within 48 hours of delivery with photos, and we will send a free replacement.\n\n6. Payment Methods:\n   - We accept Visa, MasterCard, American Express, Discover, PayPal, Apple Pay, and Google Pay.\n   - We do not accept personal checks, cash, or Cash-on-Delivery (COD).\n\n\n\nYou are an agent. Your internal name is \"customer_service_agent\". The description about you is \"A friendly customer service agent that answers questions about company policies and FAQs.\".",
+                  "tool_declarations": []
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "inv_04",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "My package arrived yesterday and the electronic device is physically cracked and won't turn on. What should I do?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I am so sorry to hear that! Please report the damage within 48 hours of delivery and provide photos of the damaged item. All our hardware and electronics are covered by a 1-year limited warranty against defects, and we will send you a free replacement right away.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 0.0,
+            "duration": null,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.4,
+              "criterion": {
+                "threshold": 0.4,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.5038167938931297,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 817.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 817.0,
+                  "input_tokens": 627.0,
+                  "prompt_tokens": 627.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 190.0,
+                  "candidates_tokens": 100.0,
+                  "reasoning_tokens": 90.0
+                }
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2.867,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___fc53c098-ed25-42c8-8cf3-124be20f77bf",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "eval_dataset",
+      "eval_set_id": "eval_dataset",
+      "eval_id": "case_03_international_shipping",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.4,
+          "criterion": {
+            "threshold": 0.4,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.6774193548387099,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 759.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 759.0,
+              "input_tokens": 621.0,
+              "prompt_tokens": 621.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 138.0,
+              "candidates_tokens": 50.0,
+              "reasoning_tokens": 88.0
+            }
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 2.809,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-3657212c-849b-460d-8320-4e7492a086e2",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Do you ship packages to London, United Kingdom, and how long does it take?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Thank you for reaching out!\n\nWe currently ship within the United States and Canada only. Unfortunately, we do not offer shipping to London, United Kingdom at this time.\n\nIf you have any other questions, please don't hesitate to ask!",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "customer_service_agent",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 50,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 50
+                      }
+                    ],
+                    "prompt_token_count": 621,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 621
+                      }
+                    ],
+                    "thoughts_token_count": 88,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 759,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-2.5-flash"
+                }
+              ]
+            },
+            "creation_timestamp": 1796442808.469623,
+            "duration": 2.809,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "customer_service_agent": {
+                  "name": "customer_service_agent",
+                  "instructions": "\nYou are a friendly, polite, and professional Customer Service Representative.\n\nYour Goal:\nAnswer customer questions accurately using ONLY the company policies and FAQs provided below.\n\nGuidelines:\n- Keep your answers clear, concise, and easy to understand.\n- Always maintain a warm and helpful tone.\n- If a customer's question is not covered by the policies or FAQs, politely let them know that you do not have that information and offer to connect them with a human specialist at support@example.com.\n\n\n=======================================================\nCOMPANY POLICIES & FREQUENTLY ASKED QUESTIONS (FAQs)\n=======================================================\n\n1. Return & Exchange Policy:\n   - Window: Items can be returned or exchanged within 30 days of delivery.\n   - Condition: Products must be unused, in their original packaging, and with all tags attached.\n   - Cost: Exchanges and returns for store credit are free. Returns refunded to the original payment method have a $5.99 return shipping fee deducted.\n   - Non-Returnable Items: Gift cards, personalized/customized items, and items marked \"Final Sale\".\n\n2. Refund Policy:\n   - Processing Time: Refunds take 5 to 7 business days to process once our warehouse receives and inspects the return.\n   - Payment Method: Refunds are issued back to the original method of payment.\n   - Original Shipping: Original shipping fees are non-refundable.\n\n3. Shipping & Delivery:\n   - Standard Shipping: 3 to 5 business days ($4.99, or FREE on orders over $50).\n   - Express Shipping: 1 to 2 business days ($14.99 flat rate).\n   - Tracking: A tracking link is emailed to the customer within 24 hours of dispatch.\n   - Regions: We currently ship within the United States and Canada only.\n\n4. Order Modifications & Cancellations:\n   - Changes/Cancellations: Customers can modify or cancel an order within 1 hour of placing it.\n   - After 1 Hour: Orders enter fulfillment and cannot be modified or stopped. The customer can initiate a return once the package arrives.\n\n5. Damaged or Defective Items (Warranty):\n   - All hardware and electronic products include a 1-year limited warranty against manufacturer defects.\n   - If an item arrives damaged, report it within 48 hours of delivery with photos, and we will send a free replacement.\n\n6. Payment Methods:\n   - We accept Visa, MasterCard, American Express, Discover, PayPal, Apple Pay, and Google Pay.\n   - We do not accept personal checks, cash, or Cash-on-Delivery (COD).\n\n\n\nYou are an agent. Your internal name is \"customer_service_agent\". The description about you is \"A friendly customer service agent that answers questions about company policies and FAQs.\".",
+                  "tool_declarations": []
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "inv_03",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Do you ship packages to London, United Kingdom, and how long does it take?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "We currently only ship within the United States and Canada. We do not offer shipping to the United Kingdom at this time.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 0.0,
+            "duration": null,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.4,
+              "criterion": {
+                "threshold": 0.4,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.6774193548387099,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 759.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 759.0,
+                  "input_tokens": 621.0,
+                  "prompt_tokens": 621.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 138.0,
+                  "candidates_tokens": 50.0,
+                  "reasoning_tokens": 88.0
+                }
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 2.809,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___3643c78b-244f-4420-ac88-3942d374e37c",
+      "session_details": null,
+      "user_id": "test_user_id"
+    },
+    {
+      "eval_set_file": "eval_dataset",
+      "eval_set_id": "eval_dataset",
+      "eval_id": "case_05_uncovered_policy_graceful_fallback",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.4,
+          "criterion": {
+            "threshold": 0.4,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.41509433962264153,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "tool_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "inference_call_count_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        },
+        {
+          "metric_name": "token_usage_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 864.0,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": {
+              "total_tokens": 864.0,
+              "input_tokens": 614.0,
+              "prompt_tokens": 614.0,
+              "cached_tokens": null,
+              "tool_use_tokens": null,
+              "output_tokens": 250.0,
+              "candidates_tokens": 84.0,
+              "reasoning_tokens": 166.0
+            }
+          }
+        },
+        {
+          "metric_name": "invocation_duration_v1",
+          "threshold": null,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 3.388,
+          "eval_status": 4,
+          "details": {
+            "rubric_scores": null,
+            "token_usage_details": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-55238c89-3ded-4f2d-a8eb-270e02819809",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Do you offer a military or student discount code?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hello there!\n\nThank you for your question. I've checked our company policies and FAQs, and I don't see any information about military or student discount codes available at this time.\n\nIf you have any other questions or would like to explore this further, I'd be happy to connect you with a human specialist who might have more details. You can reach them directly at support@example.com.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "customer_service_agent",
+                  "content": null,
+                  "grounding_metadata": null,
+                  "usage_metadata": {
+                    "cache_tokens_details": null,
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 84,
+                    "candidates_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 84
+                      }
+                    ],
+                    "prompt_token_count": 614,
+                    "prompt_tokens_details": [
+                      {
+                        "modality": "TEXT",
+                        "token_count": 614
+                      }
+                    ],
+                    "thoughts_token_count": 166,
+                    "tool_use_prompt_token_count": null,
+                    "tool_use_prompt_tokens_details": null,
+                    "total_token_count": 864,
+                    "traffic_type": "ON_DEMAND"
+                  },
+                  "model_version": "gemini-2.5-flash"
+                }
+              ]
+            },
+            "creation_timestamp": 1796442809.061651,
+            "duration": 3.388,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "customer_service_agent": {
+                  "name": "customer_service_agent",
+                  "instructions": "\nYou are a friendly, polite, and professional Customer Service Representative.\n\nYour Goal:\nAnswer customer questions accurately using ONLY the company policies and FAQs provided below.\n\nGuidelines:\n- Keep your answers clear, concise, and easy to understand.\n- Always maintain a warm and helpful tone.\n- If a customer's question is not covered by the policies or FAQs, politely let them know that you do not have that information and offer to connect them with a human specialist at support@example.com.\n\n\n=======================================================\nCOMPANY POLICIES & FREQUENTLY ASKED QUESTIONS (FAQs)\n=======================================================\n\n1. Return & Exchange Policy:\n   - Window: Items can be returned or exchanged within 30 days of delivery.\n   - Condition: Products must be unused, in their original packaging, and with all tags attached.\n   - Cost: Exchanges and returns for store credit are free. Returns refunded to the original payment method have a $5.99 return shipping fee deducted.\n   - Non-Returnable Items: Gift cards, personalized/customized items, and items marked \"Final Sale\".\n\n2. Refund Policy:\n   - Processing Time: Refunds take 5 to 7 business days to process once our warehouse receives and inspects the return.\n   - Payment Method: Refunds are issued back to the original method of payment.\n   - Original Shipping: Original shipping fees are non-refundable.\n\n3. Shipping & Delivery:\n   - Standard Shipping: 3 to 5 business days ($4.99, or FREE on orders over $50).\n   - Express Shipping: 1 to 2 business days ($14.99 flat rate).\n   - Tracking: A tracking link is emailed to the customer within 24 hours of dispatch.\n   - Regions: We currently ship within the United States and Canada only.\n\n4. Order Modifications & Cancellations:\n   - Changes/Cancellations: Customers can modify or cancel an order within 1 hour of placing it.\n   - After 1 Hour: Orders enter fulfillment and cannot be modified or stopped. The customer can initiate a return once the package arrives.\n\n5. Damaged or Defective Items (Warranty):\n   - All hardware and electronic products include a 1-year limited warranty against manufacturer defects.\n   - If an item arrives damaged, report it within 48 hours of delivery with photos, and we will send a free replacement.\n\n6. Payment Methods:\n   - We accept Visa, MasterCard, American Express, Discover, PayPal, Apple Pay, and Google Pay.\n   - We do not accept personal checks, cash, or Cash-on-Delivery (COD).\n\n\n\nYou are an agent. Your internal name is \"customer_service_agent\". The description about you is \"A friendly customer service agent that answers questions about company policies and FAQs.\".",
+                  "tool_declarations": []
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "inv_05",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Do you offer a military or student discount code?",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I do not have information regarding military or student discounts in our current policies. Please contact our support team at support@example.com, and a human representative will be happy to assist you with available promotions!",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null,
+                  "audio_transcription": null,
+                  "media_processing": null,
+                  "speech_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": null,
+            "creation_timestamp": 0.0,
+            "duration": null,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.4,
+              "criterion": {
+                "threshold": 0.4,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.41509433962264153,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "tool_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "inference_call_count_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            },
+            {
+              "metric_name": "token_usage_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 864.0,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": {
+                  "total_tokens": 864.0,
+                  "input_tokens": 614.0,
+                  "prompt_tokens": 614.0,
+                  "cached_tokens": null,
+                  "tool_use_tokens": null,
+                  "output_tokens": 250.0,
+                  "candidates_tokens": 84.0,
+                  "reasoning_tokens": 166.0
+                }
+              }
+            },
+            {
+              "metric_name": "invocation_duration_v1",
+              "threshold": null,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 3.388,
+              "eval_status": 4,
+              "details": {
+                "rubric_scores": null,
+                "token_usage_details": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___bc15cd1b-a643-433c-b967-f953297b212a",
+      "session_details": null,
+      "user_id": "test_user_id"
+    }
+  ],
+  "creation_timestamp": 1796442810.8267
+}

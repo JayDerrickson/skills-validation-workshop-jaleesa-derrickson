@@ -1,0 +1,348 @@
+/Users/jaleesa.derrickson/Library/Python/3.13/lib/python/site-packages/google/adk/dependencies/vertexai.py:19: UserWarning: The `vertexai.preview.rag` module is deprecated and will be removed in a future version. Please migrate to the `agentplatform` client. For example:
+
+    import agentplatform
+
+    client = agentplatform.Client(project="your-project", location="us-central1")
+    client.rag.create_corpus(...)
+
+  from vertexai.preview import rag as rag
+/Users/jaleesa.derrickson/Library/Python/3.13/lib/python/site-packages/google/adk/evaluation/metric_evaluator_registry.py:285: UserWarning: [EXPERIMENTAL] MetricEvaluatorRegistry: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  return MetricEvaluatorRegistry()
+/Users/jaleesa.derrickson/Library/Python/3.13/lib/python/site-packages/google/adk/cli/cli_tools_click.py:1490: UserWarning: [EXPERIMENTAL] UserSimulatorProvider: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  user_simulator_provider = UserSimulatorProvider(
+/Users/jaleesa.derrickson/Library/Python/3.13/lib/python/site-packages/google/adk/cli/cli_tools_click.py:1497: UserWarning: [EXPERIMENTAL] LocalEvalService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  eval_service = LocalEvalService(
+/Users/jaleesa.derrickson/Library/Python/3.13/lib/python/site-packages/google/adk/evaluation/simulation/user_simulator_provider.py:169: UserWarning: [EXPERIMENTAL] StaticUserSimulator: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  static_simulator = StaticUserSimulator(
+/Users/jaleesa.derrickson/Library/Python/3.13/lib/python/site-packages/google/adk/evaluation/simulation/static_user_simulator.py:39: UserWarning: [EXPERIMENTAL] UserSimulator: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  super().__init__(
+2026-12-04 22:53:25,620 - INFO - plugin_manager.py:121 - Plugin 'request_intercepter_plugin' registered.
+2026-12-04 22:53:25,620 - INFO - plugin_manager.py:121 - Plugin 'ensure_retry_options' registered.
+2026-12-04 22:53:25,673 - INFO - plugin_manager.py:121 - Plugin 'request_intercepter_plugin' registered.
+2026-12-04 22:53:25,673 - INFO - plugin_manager.py:121 - Plugin 'ensure_retry_options' registered.
+2026-12-04 22:53:25,674 - INFO - plugin_manager.py:121 - Plugin 'request_intercepter_plugin' registered.
+2026-12-04 22:53:25,674 - INFO - plugin_manager.py:121 - Plugin 'ensure_retry_options' registered.
+2026-12-04 22:53:25,675 - INFO - plugin_manager.py:121 - Plugin 'request_intercepter_plugin' registered.
+2026-12-04 22:53:25,675 - INFO - plugin_manager.py:121 - Plugin 'ensure_retry_options' registered.
+2026-12-04 22:53:26,227 - INFO - google_llm.py:263 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.VERTEX_AI, stream: False
+2026-12-04 22:53:26,227 - INFO - models.py:8428 - AFC is enabled with max remote calls: 10.
+2026-12-04 22:53:26,227 - WARNING - models.py:8432 - Direct use of automatic function calling (AFC) in AsyncModels.generate_content is not recommended. Instead, we recommend to use AFC in AsyncChat.send_message. Similarly, direct use of AFC in AsyncModels.generate_content_stream is not recommended. Instead, we recommend to use AFC in AsyncChat.send_message_stream.
+2026-12-04 22:53:26,284 - INFO - google_llm.py:263 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.VERTEX_AI, stream: False
+2026-12-04 22:53:26,284 - INFO - models.py:8428 - AFC is enabled with max remote calls: 10.
+2026-12-04 22:53:26,338 - INFO - google_llm.py:263 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.VERTEX_AI, stream: False
+2026-12-04 22:53:26,338 - INFO - models.py:8428 - AFC is enabled with max remote calls: 10.
+2026-12-04 22:53:26,394 - INFO - google_llm.py:263 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.VERTEX_AI, stream: False
+2026-12-04 22:53:26,394 - INFO - models.py:8428 - AFC is enabled with max remote calls: 10.
+2026-12-04 22:53:28,466 - INFO - google_llm.py:360 - Response received from the model.
+2026-12-04 22:53:28,468 - INFO - google_llm.py:360 - Response received from the model.
+2026-12-04 22:53:28,484 - INFO - runners.py:2310 - Closing runner...
+2026-12-04 22:53:28,484 - INFO - runners.py:2323 - Runner closed.
+2026-12-04 22:53:28,485 - INFO - plugin_manager.py:121 - Plugin 'request_intercepter_plugin' registered.
+2026-12-04 22:53:28,485 - INFO - plugin_manager.py:121 - Plugin 'ensure_retry_options' registered.
+2026-12-04 22:53:28,487 - INFO - runners.py:2310 - Closing runner...
+2026-12-04 22:53:28,487 - INFO - runners.py:2323 - Runner closed.
+2026-12-04 22:53:28,536 - INFO - google_llm.py:263 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.VERTEX_AI, stream: False
+2026-12-04 22:53:28,536 - INFO - models.py:8428 - AFC is enabled with max remote calls: 10.
+2026-12-04 22:53:29,060 - INFO - google_llm.py:360 - Response received from the model.
+2026-12-04 22:53:29,062 - INFO - runners.py:2310 - Closing runner...
+2026-12-04 22:53:29,063 - INFO - runners.py:2323 - Runner closed.
+2026-12-04 22:53:29,500 - INFO - google_llm.py:360 - Response received from the model.
+2026-12-04 22:53:29,502 - INFO - runners.py:2310 - Closing runner...
+2026-12-04 22:53:29,502 - INFO - runners.py:2323 - Runner closed.
+2026-12-04 22:53:30,805 - INFO - google_llm.py:360 - Response received from the model.
+2026-12-04 22:53:30,810 - INFO - runners.py:2310 - Closing runner...
+2026-12-04 22:53:30,810 - INFO - runners.py:2323 - Runner closed.
+2026-12-04 22:53:30,826 - INFO - local_eval_set_results_manager.py:67 - Writing eval result to file: /Users/jaleesa.derrickson/Documents/skills-validation-workshop-jaleesa-derrickson/L400-challenges/challenge_4/.adk/eval_history/challenge_4_eval_dataset_1796442810.8267.evalset_result.json
+Using evaluation criteria: criteria={'response_match_score': 0.4} custom_metrics=None user_simulator_config=None live_model_config=None
+*********************************************************************
+Eval Run Summary
+eval_dataset:
+  Tests passed: 5
+  Tests failed: 0
+********************************************************************
+Eval Set Id: eval_dataset
+Eval Id: case_02_order_cancellation_window
+Overall Eval Status: PASSED
+---------------------------------------------------------------------
+Metric: response_match_score, Status: PASSED, Score: 0.5362318840579711, Threshold: 0.4
+---------------------------------------------------------------------
+Metric: tool_call_count_v1, Status: INFORMATIONAL, Score: 0.0, Threshold: None
+---------------------------------------------------------------------
+Metric: inference_call_count_v1, Status: INFORMATIONAL, Score: 1.0, Threshold: None
+---------------------------------------------------------------------
+Metric: token_usage_v1, Status: INFORMATIONAL, Score: 855.0, Threshold: None
+Token breakdown:
+  total:            855
+    input:          624
+      prompt:       624
+        cached:     n/a
+      tool use:     n/a
+    output:         231
+      candidates:   114
+      reasoning:    117
+---------------------------------------------------------------------
+Metric: invocation_duration_v1, Status: INFORMATIONAL, Score: 2.324, Threshold: None
+---------------------------------------------------------------------
+Invocation Details:
++----+---------------------------+---------------------------+---------------------------+-----------------------+---------------------+------------------------+------------------------+---------------------------+------------------------+----------------------------+--------------------------+
+|    | prompt                    | expected_response         | actual_response           | expected_tool_calls   | actual_tool_calls   | response_match_score   | tool_call_count_v1     | inference_call_count_v1   | token_usage_v1         | token_usage_v1 breakdown   | invocation_duration_v1   |
++====+===========================+===========================+===========================+=======================+=====================+========================+========================+===========================+========================+============================+==========================+
+|  0 | I placed an order 3 hours | Unfortunately, orders can | Hello there!  Thank you   |                       |                     | Status: PASSED, Score: | Status: INFORMATIONAL, | Status: INFORMATIONAL,    | Status: INFORMATIONAL, | total_tokens: 855,         | Status: INFORMATIONAL,   |
+|    | ago and                   | only be                   | for reaching              |                       |                     | 0.5362318840579711     | Score: 0.0             | Score: 1.0                | Score: 855.0           | input_tokens: 624,         | Score: 2.324             |
+|    | changed my mind. Can you  | modified or canceled      | out.  According to our    |                       |                     |                        |                        |                           |                        | prompt_tokens: 624,        |                          |
+|    | cancel it for             | within 1 hour of          | policy, orders            |                       |                     |                        |                        |                           |                        | cached_tokens: n/a,        |                          |
+|    | me?                       | placing them. Since it    | can be modified or        |                       |                     |                        |                        |                           |                        | tool_use_tokens: n/a,      |                          |
+|    |                           | has been 3 hours,         | canceled within 1         |                       |                     |                        |                        |                           |                        | output_tokens:             |                          |
+|    |                           | your order has already    | hour of being placed.     |                       |                     |                        |                        |                           |                        | 231, candidates_tokens:    |                          |
+|    |                           | entered the               | After this time,          |                       |                     |                        |                        |                           |                        | 114,                       |                          |
+|    |                           | fulfillment process and   | orders enter fulfillment  |                       |                     |                        |                        |                           |                        | reasoning_tokens: 117      |                          |
+|    |                           | cannot be                 | and cannot be             |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | canceled or stopped.      | stopped.  Since your      |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | However, you can          | order was placed 3        |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | initiate a return once    | hours ago, it has already |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | the package               | entered the               |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | arrives.                  | fulfillment process and   |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | unfortunately,            |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | we are unable to cancel   |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | it for you at             |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | this stage. However, once |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | your package              |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | arrives, you are welcome  |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | to initiate a             |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | return if you still wish  |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | to do so.  I              |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | hope this helps! Please   |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | let me know if            |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | you have any other        |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | questions.                |                       |                     |                        |                        |                           |                        |                            |                          |
++----+---------------------------+---------------------------+---------------------------+-----------------------+---------------------+------------------------+------------------------+---------------------------+------------------------+----------------------------+--------------------------+
+
+
+
+********************************************************************
+Eval Set Id: eval_dataset
+Eval Id: case_01_return_policy_and_fees
+Overall Eval Status: PASSED
+---------------------------------------------------------------------
+Metric: response_match_score, Status: PASSED, Score: 0.45454545454545453, Threshold: 0.4
+---------------------------------------------------------------------
+Metric: tool_call_count_v1, Status: INFORMATIONAL, Score: 0.0, Threshold: None
+---------------------------------------------------------------------
+Metric: inference_call_count_v1, Status: INFORMATIONAL, Score: 1.0, Threshold: None
+---------------------------------------------------------------------
+Metric: token_usage_v1, Status: INFORMATIONAL, Score: 1038.0, Threshold: None
+Token breakdown:
+  total:            1038
+    input:          637
+      prompt:       637
+        cached:     n/a
+      tool use:     n/a
+    output:         401
+      candidates:   177
+      reasoning:    224
+---------------------------------------------------------------------
+Metric: invocation_duration_v1, Status: INFORMATIONAL, Score: 3.828, Threshold: None
+---------------------------------------------------------------------
+Invocation Details:
++----+---------------------------+---------------------------+---------------------------+-----------------------+---------------------+------------------------+------------------------+---------------------------+------------------------+----------------------------+--------------------------+
+|    | prompt                    | expected_response         | actual_response           | expected_tool_calls   | actual_tool_calls   | response_match_score   | tool_call_count_v1     | inference_call_count_v1   | token_usage_v1         | token_usage_v1 breakdown   | invocation_duration_v1   |
++====+===========================+===========================+===========================+=======================+=====================+========================+========================+===========================+========================+============================+==========================+
+|  0 | I received my order 15    | Yes, you can return your  | Certainly! I'd be happy   |                       |                     | Status: PASSED, Score: | Status: INFORMATIONAL, | Status: INFORMATIONAL,    | Status: INFORMATIONAL, | total_tokens: 1038,        | Status: INFORMATIONAL,   |
+|    | days ago and want         | item within 30            | to help you with          |                       |                     | 0.45454545454545453    | Score: 0.0             | Score: 1.0                | Score: 1038.0          | input_tokens: 637,         | Score: 3.828             |
+|    | to return it for a refund | days of delivery as long  | that.  Yes, you can       |                       |                     |                        |                        |                           |                        | prompt_tokens: 637,        |                          |
+|    | to my credit              | as it is                  | absolutely return         |                       |                     |                        |                        |                           |                        | cached_tokens: n/a,        |                          |
+|    | card. Can I do that, and  | unused, in its original   | your order for a refund   |                       |                     |                        |                        |                           |                        | tool_use_tokens: n/a,      |                          |
+|    | is there any              | packaging, and            | to your credit            |                       |                     |                        |                        |                           |                        | output_tokens:             |                          |
+|    | fee?                      | has all tags attached.    | card. Our policy allows   |                       |                     |                        |                        |                           |                        | 401, candidates_tokens:    |                          |
+|    |                           | Because you want          | returns within            |                       |                     |                        |                        |                           |                        | 177,                       |                          |
+|    |                           | a refund to your original | 30 days of delivery, and  |                       |                     |                        |                        |                           |                        | reasoning_tokens: 224      |                          |
+|    |                           | payment                   | since you                 |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | method, a $5.99 return    | received your order 15    |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | shipping fee will         | days ago, you are         |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | be deducted from your     | well within that window.  |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | refund.                   | Please keep in            |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | Alternatively, returns    | mind that the item must   |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | for store credit          | be unused, in             |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | or exchanges are          | its original packaging,   |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           | completely free.          | and with all              |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | tags attached to be       |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | eligible for a            |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | return.  Regarding fees,  |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | returns                   |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | refunded to the original  |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | payment method            |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | (like your credit card)   |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | will have a               |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | $5.99 return shipping fee |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | deducted from             |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | your refund amount. The   |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | original                  |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | shipping fees are also    |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | non-refundable.           |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | Once our warehouse        |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | receives and inspects     |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | your return, it typically |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | takes 5 to 7              |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | business days for the     |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | refund to process.        |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | If you have any other     |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | questions, please         |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                           |                           | don't hesitate to ask!    |                       |                     |                        |                        |                           |                        |                            |                          |
++----+---------------------------+---------------------------+---------------------------+-----------------------+---------------------+------------------------+------------------------+---------------------------+------------------------+----------------------------+--------------------------+
+
+
+
+********************************************************************
+Eval Set Id: eval_dataset
+Eval Id: case_04_damaged_defective_item
+Overall Eval Status: PASSED
+---------------------------------------------------------------------
+Metric: response_match_score, Status: PASSED, Score: 0.5038167938931297, Threshold: 0.4
+---------------------------------------------------------------------
+Metric: tool_call_count_v1, Status: INFORMATIONAL, Score: 0.0, Threshold: None
+---------------------------------------------------------------------
+Metric: inference_call_count_v1, Status: INFORMATIONAL, Score: 1.0, Threshold: None
+---------------------------------------------------------------------
+Metric: token_usage_v1, Status: INFORMATIONAL, Score: 817.0, Threshold: None
+Token breakdown:
+  total:            817
+    input:          627
+      prompt:       627
+        cached:     n/a
+      tool use:     n/a
+    output:         190
+      candidates:   100
+      reasoning:    90
+---------------------------------------------------------------------
+Metric: invocation_duration_v1, Status: INFORMATIONAL, Score: 2.867, Threshold: None
+---------------------------------------------------------------------
+Invocation Details:
++----+-------------------------+--------------------------+---------------------------+-----------------------+---------------------+------------------------+------------------------+---------------------------+------------------------+----------------------------+--------------------------+
+|    | prompt                  | expected_response        | actual_response           | expected_tool_calls   | actual_tool_calls   | response_match_score   | tool_call_count_v1     | inference_call_count_v1   | token_usage_v1         | token_usage_v1 breakdown   | invocation_duration_v1   |
++====+=========================+==========================+===========================+=======================+=====================+========================+========================+===========================+========================+============================+==========================+
+|  0 | My package arrived      | I am so sorry to hear    | Oh dear, I'm so sorry to  |                       |                     | Status: PASSED, Score: | Status: INFORMATIONAL, | Status: INFORMATIONAL,    | Status: INFORMATIONAL, | total_tokens: 817,         | Status: INFORMATIONAL,   |
+|    | yesterday and the       | that! Please             | hear that your            |                       |                     | 0.5038167938931297     | Score: 0.0             | Score: 1.0                | Score: 817.0           | input_tokens: 627,         | Score: 2.867             |
+|    | electronic device is    | report the damage within | electronic device arrived |                       |                     |                        |                        |                           |                        | prompt_tokens: 627,        |                          |
+|    | physically cracked      | 48 hours of              | physically                |                       |                     |                        |                        |                           |                        | cached_tokens: n/a,        |                          |
+|    | and won't turn on. What | delivery and provide     | cracked and won't turn    |                       |                     |                        |                        |                           |                        | tool_use_tokens: n/a,      |                          |
+|    | should I do?            | photos of the            | on. That's                |                       |                     |                        |                        |                           |                        | output_tokens:             |                          |
+|    |                         | damaged item. All our    | certainly not what we     |                       |                     |                        |                        |                           |                        | 190, candidates_tokens:    |                          |
+|    |                         | hardware and             | want for our              |                       |                     |                        |                        |                           |                        | 100,                       |                          |
+|    |                         | electronics are covered  | customers!  According to  |                       |                     |                        |                        |                           |                        | reasoning_tokens: 90       |                          |
+|    |                         | by a 1-year              | our policy on             |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         | limited warranty against | damaged items, if an item |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         | defects, and we          | arrives                   |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         | will send you a free     | damaged, please report it |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         | replacement right        | within 48                 |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         | away.                    | hours of delivery with    |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | photos, and we            |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | will be happy to send you |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | a free                    |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | replacement.  Please      |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | provide us with the       |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | necessary photos, and     |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | we'll take care of        |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | getting a new one out to  |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | you!                      |                       |                     |                        |                        |                           |                        |                            |                          |
++----+-------------------------+--------------------------+---------------------------+-----------------------+---------------------+------------------------+------------------------+---------------------------+------------------------+----------------------------+--------------------------+
+
+
+
+********************************************************************
+Eval Set Id: eval_dataset
+Eval Id: case_03_international_shipping
+Overall Eval Status: PASSED
+---------------------------------------------------------------------
+Metric: response_match_score, Status: PASSED, Score: 0.6774193548387099, Threshold: 0.4
+---------------------------------------------------------------------
+Metric: tool_call_count_v1, Status: INFORMATIONAL, Score: 0.0, Threshold: None
+---------------------------------------------------------------------
+Metric: inference_call_count_v1, Status: INFORMATIONAL, Score: 1.0, Threshold: None
+---------------------------------------------------------------------
+Metric: token_usage_v1, Status: INFORMATIONAL, Score: 759.0, Threshold: None
+Token breakdown:
+  total:            759
+    input:          621
+      prompt:       621
+        cached:     n/a
+      tool use:     n/a
+    output:         138
+      candidates:   50
+      reasoning:    88
+---------------------------------------------------------------------
+Metric: invocation_duration_v1, Status: INFORMATIONAL, Score: 2.809, Threshold: None
+---------------------------------------------------------------------
+Invocation Details:
++----+-------------------------+--------------------------+---------------------------+-----------------------+---------------------+------------------------+------------------------+---------------------------+------------------------+----------------------------+--------------------------+
+|    | prompt                  | expected_response        | actual_response           | expected_tool_calls   | actual_tool_calls   | response_match_score   | tool_call_count_v1     | inference_call_count_v1   | token_usage_v1         | token_usage_v1 breakdown   | invocation_duration_v1   |
++====+=========================+==========================+===========================+=======================+=====================+========================+========================+===========================+========================+============================+==========================+
+|  0 | Do you ship packages to | We currently only ship   | Thank you for reaching    |                       |                     | Status: PASSED, Score: | Status: INFORMATIONAL, | Status: INFORMATIONAL,    | Status: INFORMATIONAL, | total_tokens: 759,         | Status: INFORMATIONAL,   |
+|    | London, United          | within the United        | out!  We                  |                       |                     | 0.6774193548387099     | Score: 0.0             | Score: 1.0                | Score: 759.0           | input_tokens: 621,         | Score: 2.809             |
+|    | Kingdom, and how long   | States and Canada. We do | currently ship within the |                       |                     |                        |                        |                           |                        | prompt_tokens: 621,        |                          |
+|    | does it take?           | not offer                | United States             |                       |                     |                        |                        |                           |                        | cached_tokens: n/a,        |                          |
+|    |                         | shipping to the United   | and Canada only.          |                       |                     |                        |                        |                           |                        | tool_use_tokens: n/a,      |                          |
+|    |                         | Kingdom at this          | Unfortunately, we do      |                       |                     |                        |                        |                           |                        | output_tokens:             |                          |
+|    |                         | time.                    | not offer shipping to     |                       |                     |                        |                        |                           |                        | 138, candidates_tokens:    |                          |
+|    |                         |                          | London, United            |                       |                     |                        |                        |                           |                        | 50,                        |                          |
+|    |                         |                          | Kingdom at this time.  If |                       |                     |                        |                        |                           |                        | reasoning_tokens: 88       |                          |
+|    |                         |                          | you have any              |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | other questions, please   |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | don't hesitate            |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                          | to ask!                   |                       |                     |                        |                        |                           |                        |                            |                          |
++----+-------------------------+--------------------------+---------------------------+-----------------------+---------------------+------------------------+------------------------+---------------------------+------------------------+----------------------------+--------------------------+
+
+
+
+********************************************************************
+Eval Set Id: eval_dataset
+Eval Id: case_05_uncovered_policy_graceful_fallback
+Overall Eval Status: PASSED
+---------------------------------------------------------------------
+Metric: response_match_score, Status: PASSED, Score: 0.41509433962264153, Threshold: 0.4
+---------------------------------------------------------------------
+Metric: tool_call_count_v1, Status: INFORMATIONAL, Score: 0.0, Threshold: None
+---------------------------------------------------------------------
+Metric: inference_call_count_v1, Status: INFORMATIONAL, Score: 1.0, Threshold: None
+---------------------------------------------------------------------
+Metric: token_usage_v1, Status: INFORMATIONAL, Score: 864.0, Threshold: None
+Token breakdown:
+  total:            864
+    input:          614
+      prompt:       614
+        cached:     n/a
+      tool use:     n/a
+    output:         250
+      candidates:   84
+      reasoning:    166
+---------------------------------------------------------------------
+Metric: invocation_duration_v1, Status: INFORMATIONAL, Score: 3.388, Threshold: None
+---------------------------------------------------------------------
+Invocation Details:
++----+-------------------------+---------------------------+---------------------------+-----------------------+---------------------+------------------------+------------------------+---------------------------+------------------------+----------------------------+--------------------------+
+|    | prompt                  | expected_response         | actual_response           | expected_tool_calls   | actual_tool_calls   | response_match_score   | tool_call_count_v1     | inference_call_count_v1   | token_usage_v1         | token_usage_v1 breakdown   | invocation_duration_v1   |
++====+=========================+===========================+===========================+=======================+=====================+========================+========================+===========================+========================+============================+==========================+
+|  0 | Do you offer a military | I do not have information | Hello there!  Thank you   |                       |                     | Status: PASSED, Score: | Status: INFORMATIONAL, | Status: INFORMATIONAL,    | Status: INFORMATIONAL, | total_tokens: 864,         | Status: INFORMATIONAL,   |
+|    | or student              | regarding                 | for your                  |                       |                     | 0.41509433962264153    | Score: 0.0             | Score: 1.0                | Score: 864.0           | input_tokens: 614,         | Score: 3.388             |
+|    | discount code?          | military or student       | question. I've checked    |                       |                     |                        |                        |                           |                        | prompt_tokens: 614,        |                          |
+|    |                         | discounts in our          | our company               |                       |                     |                        |                        |                           |                        | cached_tokens: n/a,        |                          |
+|    |                         | current policies. Please  | policies and FAQs, and I  |                       |                     |                        |                        |                           |                        | tool_use_tokens: n/a,      |                          |
+|    |                         | contact our               | don't see any             |                       |                     |                        |                        |                           |                        | output_tokens:             |                          |
+|    |                         | support team at           | information about         |                       |                     |                        |                        |                           |                        | 250, candidates_tokens:    |                          |
+|    |                         | support@example.com, and  | military or student       |                       |                     |                        |                        |                           |                        | 84,                        |                          |
+|    |                         | a human representative    | discount codes available  |                       |                     |                        |                        |                           |                        | reasoning_tokens: 166      |                          |
+|    |                         | will be happy to          | at this time.             |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         | assist you with available | If you have any other     |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         | promotions!               | questions or would        |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                           | like to explore this      |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                           | further, I'd be           |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                           | happy to connect you with |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                           | a human                   |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                           | specialist who might have |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                           | more details.             |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                           | You can reach them        |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                           | directly at               |                       |                     |                        |                        |                           |                        |                            |                          |
+|    |                         |                           | support@example.com.      |                       |                     |                        |                        |                           |                        |                            |                          |
++----+-------------------------+---------------------------+---------------------------+-----------------------+---------------------+------------------------+------------------------+---------------------------+------------------------+----------------------------+--------------------------+
+
+
+
